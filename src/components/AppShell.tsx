@@ -5,7 +5,7 @@ import { StudentDashboard } from '@/components/views/StudentDashboard'
 import { TestRunner } from '@/components/views/TestRunner'
 import { AdminDashboard } from '@/components/views/AdminDashboard'
 import { CounsellorDashboard } from '@/components/views/CounsellorDashboard'
-import { ReportView } from '@/components/views/ReportView'
+import { CreamReportView } from '@/components/views/CreamReportView'
 import { Brain, LogOut, ShieldCheck, GraduationCap, Stethoscope } from 'lucide-react'
 import { ChangePasswordDialog } from '@/components/ChangePasswordDialog'
 
@@ -61,7 +61,7 @@ export function AppShell() {
         {!user && (view === 'landing' || view === 'login' || view === 'register') && <AuthView />}
         {user?.role === 'STUDENT' && view === 'student-dashboard' && <StudentDashboard />}
         {view === 'test-runner' && <TestRunner />}
-        {view === 'report-view' && <ReportView />}
+        {view === 'report-view' && <CreamReportView />}
         {user?.role === 'SUPER_ADMIN' && view === 'admin-dashboard' && <AdminDashboard />}
         {user?.role === 'COUNSELLOR' && view === 'counsellor-dashboard' && <CounsellorDashboard />}
       </main>
