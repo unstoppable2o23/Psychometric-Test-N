@@ -1,0 +1,1840 @@
+1. Commerce Career Selector (76 Questions · 19 Clusters)
+01_commerce_career_selector.json
+JSON
+
+{
+  "testId": "commerce-career-selector",
+  "title": "Commerce Career Selector",
+  "questionCount": 76,
+  "scale": [
+    "Strongly Disagree",
+    "Disagree",
+    "Neutral",
+    "Agree",
+    "Strongly Agree"
+  ],
+  "financialClusters": [
+    "Accounts/Taxation",
+    "Analytics",
+    "Financial Auditing and Investigation",
+    "Credit Management",
+    "Financial Banking and Investment",
+    "Financial Management",
+    "Monitoring and Evaluation Specialist",
+    "Trading"
+  ],
+  "clusters": {
+    "Accounts/Taxation": [
+      "Accountant",
+      "Cost Accountant",
+      "Chartered Accountant",
+      "Tax Advisor/Tax Inspector"
+    ],
+    "Analytics": [
+      "Statistician",
+      "Business Analyst / Market Analyst"
+    ],
+    "Communication and Media": [
+      "Radio and TV Anchoring, News Reading, Theater",
+      "Stage and Voice Over Artist, Public Relations",
+      "Photography, Advertisement, Online Media, Video and Audio Editor, Camera and Light Professional",
+      "Sound Technician etc."
+    ],
+    "Computer Related Designing": [
+      "Web Designer, Graphic Designer, Animator, Game Designer, Illustrator, Multimedia Designer"
+    ],
+    "Financial Auditing and Investigation": [
+      "Security Analyst",
+      "Financial Analyst",
+      "Investment Analyst",
+      "Fraud Management",
+      "Auditor, Actuary"
+    ],
+    "Credit Management": [
+      "Risk Management"
+    ],
+    "Financial Banking and Investment": [
+      "Actuary",
+      "Corporate/Personal Banker",
+      "Treasury Management",
+      "Insurance Specialist",
+      "Investment Banker"
+    ],
+    "Financial Management": [
+      "Real Estate / Property Management",
+      "Finance Management",
+      "Sale/Purchase Management",
+      "Wealth Management",
+      "Asset Management",
+      "Micro Finance Management",
+      "Financial Planner"
+    ],
+    "Monitoring and Evaluation Specialist": [
+      "Economist, Economic Advisor",
+      "Financial Planner",
+      "Budget Analyst",
+      "Financial Analyst"
+    ],
+    "Hospitality and Tourism": [
+      "Travel Agent, Tourism Manager, Logistics Manager",
+      "Transportation Support, Airhostess, Cabin Crew",
+      "Customer Service Manager, Travel Desk Officer",
+      "Event Manager"
+    ],
+    "Hotel": [
+      "Hotel Manager, Facility Maintenance, Chef, Food and Beverage Specialist, Cleaning and Housekeeping In Charges, Restaurant and Bar In Charge"
+    ],
+    "Industrial Designing": [
+      "Fashion Designer, Textile Designer, Knitwear Designer, Accessory Designer, Jewellery Designer, Interior Designer"
+    ],
+    "Journalism": [
+      "Journalist – Print or Electronic, Reporter, Editor",
+      "Copy Writer, Screen Play Writer, Content Writer"
+    ],
+    "Languages": [
+      "Linguist, Translator, Interpreter, News Reader",
+      "Bilingual Educator, Copy Writer and Editor, Grant and Proposal Writer, Professor, Teacher and Trainer, Public Relations, Publication, Research"
+    ],
+    "Law": [
+      "Corporate / Company Lawyer",
+      "Tax Lawyer",
+      "Banking Solicitor",
+      "Company Secretary"
+    ],
+    "Management": [
+      "Banking and Insurance Management",
+      "Finance Management",
+      "HR Management",
+      "Marketing and Sales Management",
+      "Operations Management",
+      "Rural Management",
+      "Export Management"
+    ],
+    "Social Sciences": [
+      "Teacher and Professor, Social Workers",
+      "Relationship Counselor, Career Counselor",
+      "Philosopher, Critic and Political Analyst",
+      "Activist, Reformer, Researcher"
+    ],
+    "Teaching and Education": [
+      "Nursery or Pre-Primary Teacher, Primary, Middle School, Secondary and Senior Secondary Teacher",
+      "Lecturer and Professor, Institute Trainer, Tutor",
+      "Coaching Centre Trainer, Academic Head or Principal"
+    ],
+    "Trading": [
+      "Stock Broker",
+      "Foreign Exchange Trader",
+      "Derivative Trader",
+      "Commodity Trader"
+    ]
+  },
+  "questions": [
+    { "id": 1, "text": "I enjoy maintaining ledger books and balancing accounts.", "cluster": "Accounts/Taxation" },
+    { "id": 2, "text": "I am interested in learning about direct and indirect tax laws.", "cluster": "Accounts/Taxation" },
+    { "id": 3, "text": "Auditing financial statements sounds like an interesting job.", "cluster": "Accounts/Taxation" },
+    { "id": 4, "text": "I would like to help individuals and companies file their taxes.", "cluster": "Accounts/Taxation" },
+    { "id": 5, "text": "I like working with statistical data to find trends.", "cluster": "Analytics" },
+    { "id": 6, "text": "Using data to solve business problems excites me.", "cluster": "Analytics" },
+    { "id": 7, "text": "I enjoy creating charts and graphs to represent data.", "cluster": "Analytics" },
+    { "id": 8, "text": "Market research and consumer data analysis appeal to me.", "cluster": "Analytics" },
+    { "id": 9, "text": "I am interested in working in radio or TV broadcasting.", "cluster": "Communication and Media" },
+    { "id": 10, "text": "Public relations and managing corporate image interest me.", "cluster": "Communication and Media" },
+    { "id": 11, "text": "I would enjoy operating cameras or editing video content.", "cluster": "Communication and Media" },
+    { "id": 12, "text": "Advertisement and media production fascinate me.", "cluster": "Communication and Media" },
+    { "id": 13, "text": "I enjoy designing websites and user interfaces.", "cluster": "Computer Related Designing" },
+    { "id": 14, "text": "Graphic design and illustration are skills I want to develop.", "cluster": "Computer Related Designing" },
+    { "id": 15, "text": "I am interested in animation and game design.", "cluster": "Computer Related Designing" },
+    { "id": 16, "text": "Creating multimedia content feels like a great career path.", "cluster": "Computer Related Designing" },
+    { "id": 17, "text": "Investigating financial frauds sounds exciting to me.", "cluster": "Financial Auditing and Investigation" },
+    { "id": 18, "text": "I would like to analyze investment opportunities for clients.", "cluster": "Financial Auditing and Investigation" },
+    { "id": 19, "text": "Evaluating company securities is a career I'd enjoy.", "cluster": "Financial Auditing and Investigation" },
+    { "id": 20, "text": "I am interested in actuarial science and risk calculation.", "cluster": "Financial Auditing and Investigation" },
+    { "id": 21, "text": "Assessing creditworthiness of individuals sounds interesting.", "cluster": "Credit Management" },
+    { "id": 22, "text": "I would like to manage risk in financial institutions.", "cluster": "Credit Management" },
+    { "id": 23, "text": "Loan approval and credit analysis appeal to me.", "cluster": "Credit Management" },
+    { "id": 24, "text": "I enjoy evaluating the financial stability of borrowers.", "cluster": "Credit Management" },
+    { "id": 25, "text": "Working in a bank as a personal banker appeals to me.", "cluster": "Financial Banking and Investment" },
+    { "id": 26, "text": "I am interested in treasury and foreign exchange management.", "cluster": "Financial Banking and Investment" },
+    { "id": 27, "text": "Insurance and risk protection products interest me.", "cluster": "Financial Banking and Investment" },
+    { "id": 28, "text": "I would enjoy a career in investment banking.", "cluster": "Financial Banking and Investment" },
+    { "id": 29, "text": "I want to manage real estate properties and assets.", "cluster": "Financial Management" },
+    { "id": 30, "text": "Wealth management for high-net-worth individuals sounds rewarding.", "cluster": "Financial Management" },
+    { "id": 31, "text": "I am interested in managing micro-finance institutions.", "cluster": "Financial Management" },
+    { "id": 32, "text": "Financial planning for families and businesses interests me.", "cluster": "Financial Management" },
+    { "id": 33, "text": "I would like to work as an economic advisor.", "cluster": "Monitoring and Evaluation Specialist" },
+    { "id": 34, "text": "Preparing budget analyses for organizations sounds interesting.", "cluster": "Monitoring and Evaluation Specialist" },
+    { "id": 35, "text": "Monitoring project evaluations and outcomes appeals to me.", "cluster": "Monitoring and Evaluation Specialist" },
+    { "id": 36, "text": "I enjoy analyzing economic indicators and policies.", "cluster": "Monitoring and Evaluation Specialist" },
+    { "id": 37, "text": "I want to work in the travel and tourism industry.", "cluster": "Hospitality and Tourism" },
+    { "id": 38, "text": "Managing logistics and transportation sounds like a good career.", "cluster": "Hospitality and Tourism" },
+    { "id": 39, "text": "I would enjoy working as an event manager or travel agent.", "cluster": "Hospitality and Tourism" },
+    { "id": 40, "text": "Working as cabin crew or customer service manager appeals to me.", "cluster": "Hospitality and Tourism" },
+    { "id": 41, "text": "I am interested in hotel management and operations.", "cluster": "Hotel" },
+    { "id": 42, "text": "Food and beverage service management excites me.", "cluster": "Hotel" },
+    { "id": 43, "text": "I would like to work in housekeeping or facility maintenance.", "cluster": "Hotel" },
+    { "id": 44, "text": "Managing a restaurant or bar sounds like a career I'd enjoy.", "cluster": "Hotel" },
+    { "id": 45, "text": "I have a keen interest in fashion and textile design.", "cluster": "Industrial Designing" },
+    { "id": 46, "text": "Designing jewelry or accessories appeals to me.", "cluster": "Industrial Designing" },
+    { "id": 47, "text": "I would enjoy working as an interior designer.", "cluster": "Industrial Designing" },
+    { "id": 48, "text": "Creating industrial product designs is fascinating.", "cluster": "Industrial Designing" },
+    { "id": 49, "text": "I want to work as a reporter for a newspaper or news channel.", "cluster": "Journalism" },
+    { "id": 50, "text": "Editing and copywriting are skills I want to pursue.", "cluster": "Journalism" },
+    { "id": 51, "text": "Writing screenplays or content for websites sounds exciting.", "cluster": "Journalism" },
+    { "id": 52, "text": "Investigative journalism and news analysis interest me.", "cluster": "Journalism" },
+    { "id": 53, "text": "I would love to work as a translator or interpreter.", "cluster": "Languages" },
+    { "id": 54, "text": "Bilingual education and teaching languages appeal to me.", "cluster": "Languages" },
+    { "id": 55, "text": "I am interested in writing grant proposals and publications.", "cluster": "Languages" },
+    { "id": 56, "text": "Linguistics and language research fascinate me.", "cluster": "Languages" },
+    { "id": 57, "text": "I am interested in corporate law and legal compliance.", "cluster": "Law" },
+    { "id": 58, "text": "Working as a tax lawyer or banking solicitor appeals to me.", "cluster": "Law" },
+    { "id": 59, "text": "Company secretarial and legal advisory roles interest me.", "cluster": "Law" },
+    { "id": 60, "text": "I would like to represent companies in legal matters.", "cluster": "Law" },
+    { "id": 61, "text": "I want to work in HR management and recruitment.", "cluster": "Management" },
+    { "id": 62, "text": "Marketing and sales management excite me.", "cluster": "Management" },
+    { "id": 63, "text": "Operations and supply chain management sound interesting.", "cluster": "Management" },
+    { "id": 64, "text": "I would like to manage rural or export businesses.", "cluster": "Management" },
+    { "id": 65, "text": "I want to work as a social worker or relationship counselor.", "cluster": "Social Sciences" },
+    { "id": 66, "text": "Activism and social reform are causes I care about.", "cluster": "Social Sciences" },
+    { "id": 67, "text": "Political analysis and criticism interest me.", "cluster": "Social Sciences" },
+    { "id": 68, "text": "Conducting social research sounds like a fulfilling career.", "cluster": "Social Sciences" },
+    { "id": 69, "text": "I would love to teach in a primary or secondary school.", "cluster": "Teaching and Education" },
+    { "id": 70, "text": "Becoming a college professor or lecturer is my goal.", "cluster": "Teaching and Education" },
+    { "id": 71, "text": "Working as a trainer in a coaching center appeals to me.", "cluster": "Teaching and Education" },
+    { "id": 72, "text": "I am interested in academic administration and leadership.", "cluster": "Teaching and Education" },
+    { "id": 73, "text": "I want to work as a stockbroker in the financial markets.", "cluster": "Trading" },
+    { "id": 74, "text": "Foreign exchange and derivative trading excite me.", "cluster": "Trading" },
+    { "id": 75, "text": "Commodity trading is a career I'd like to explore.", "cluster": "Trading" },
+    { "id": 76, "text": "I enjoy watching market fluctuations and making quick decisions.", "cluster": "Trading" }
+  ]
+}
+
+01_commerce_career_selector.scorer.ts
+TypeScript
+
+import data from "./01_commerce_career_selector.json";
+
+export type InterestTier = "High" | "Medium" | "Low";
+
+export interface CommerceScoreResult {
+  clusterScores: Record<string, number>;
+  clusterPercentages: Record<string, number>;
+  tiers: Record<string, InterestTier>;
+  rankedClusters: Array<{
+    cluster: string;
+    score: number;
+    maxScore: number;
+    percentage: number;
+    tier: InterestTier;
+    domain: "Financial" | "Non-Financial";
+    careers: string[];
+  }>;
+  preferredDomain: "Financial Domain" | "Non-Financial Domain";
+  financialSharePct: number;
+  nonFinancialSharePct: number;
+}
+
+export function scoreCommerceCareerSelector(answers: Array<number | null>): CommerceScoreResult {
+  const clusterScores: Record<string, number> = {};
+  Object.keys(data.clusters).forEach((c) => {
+    clusterScores[c] = 0;
+  });
+
+  data.questions.forEach((q, idx) => {
+    const val = answers[idx];
+    if (typeof val === "number" && val >= 1 && val <= 5) {
+      clusterScores[q.cluster] += val;
+    }
+  });
+
+  const sortedEntries = Object.entries(clusterScores).sort((a, b) => b[1] - a[1]);
+  const third = Math.floor(sortedEntries.length / 3);
+  const tiers: Record<string, InterestTier> = {};
+  sortedEntries.forEach(([c], i) => {
+    tiers[c] = i < third ? "High" : i < third * 2 ? "Medium" : "Low";
+  });
+
+  let finSum = 0;
+  let nonFinSum = 0;
+  const clusterPercentages: Record<string, number> = {};
+
+  for (const [cluster, raw] of Object.entries(clusterScores)) {
+    clusterPercentages[cluster] = Math.round((raw / 20) * 100);
+    if (data.financialClusters.includes(cluster)) {
+      finSum += raw;
+    } else {
+      nonFinSum += raw;
+    }
+  }
+
+  const total = finSum + nonFinSum || 1;
+  const financialSharePct = Math.round((finSum / total) * 100);
+  const nonFinancialSharePct = 100 - financialSharePct;
+  const preferredDomain = finSum >= nonFinSum ? "Financial Domain" : "Non-Financial Domain";
+
+  const rankedClusters = sortedEntries.map(([cluster, score]) => ({
+    cluster,
+    score,
+    maxScore: 20,
+    percentage: Math.round((score / 20) * 100),
+    tier: tiers[cluster],
+    domain: data.financialClusters.includes(cluster) ? "Financial" : "Non-Financial",
+    careers: data.clusters[cluster] ?? [],
+  }));
+
+  return {
+    clusterScores,
+    clusterPercentages,
+    tiers,
+    rankedClusters,
+    preferredDomain,
+    financialSharePct,
+    nonFinancialSharePct,
+  };
+}
+
+2. Engineering Branch Selector (56 Questions · 14 Branch Groups)
+02_engineering_branch_selector.json
+JSON
+
+{
+  "testId": "engineering-branch-selector",
+  "title": "Engineering Branch Selector",
+  "questionCount": 56,
+  "scale": [
+    "Strongly Disagree",
+    "Disagree",
+    "Neutral",
+    "Agree",
+    "Strongly Agree"
+  ],
+  "branches": {
+    "Software Design": [
+      "Computer Science Engineering",
+      "Information Technology"
+    ],
+    "Flying and Mechanics": [
+      "Aeronautical Engineering"
+    ],
+    "Manufacturing Research & Practices": [
+      "Production Engineering",
+      "Manufacturing Engineering"
+    ],
+    "Application of Electricity & Electronics": [
+      "Electrical Engineering",
+      "Electronics Engineering",
+      "Instrumentation Engineering",
+      "Optical Engineering",
+      "TeleCommunication Engineering"
+    ],
+    "Application of Biology": [
+      "Biochemical Engineering",
+      "Biomedical Engineering",
+      "Biotechnology"
+    ],
+    "Chemical Research": [
+      "Chemical Engineering",
+      "Nuclear Engineering"
+    ],
+    "Chemicals Compounds Study": [
+      "Plastic Technology",
+      "Polymer Technology",
+      "Rubber Technology"
+    ],
+    "Application of Bioprocess": [
+      "Leather Technology",
+      "Pulp and Paper Engineering",
+      "Textile Engineering"
+    ],
+    "Natural Resources in Water": [
+      "Marine Engineering",
+      "Naval and Ocean Engineering",
+      "Petroleum and Oil Engineering"
+    ],
+    "Of Surface and Substrates": [
+      "Ceramic Engineering",
+      "Paint Technology"
+    ],
+    "Agro Based": [
+      "Agriculture Engineering",
+      "Food Technology"
+    ],
+    "Construction and Structures": [
+      "Architecture Engineering",
+      "Civil Engineering"
+    ],
+    "Machines & Tools": [
+      "Automation and Robotic Engineering",
+      "Automobile Engineering",
+      "Mechanical Engineering"
+    ],
+    "Natural Resources on Earth": [
+      "Environmental Engineering",
+      "Material and Metallurgical Engineering",
+      "Mining Engineering"
+    ]
+  },
+  "sectors": {
+    "Digital, Electrical & Aero": [
+      "Software Design",
+      "Application of Electricity & Electronics",
+      "Flying and Mechanics"
+    ],
+    "Mechanical, Civil & Production": [
+      "Machines & Tools",
+      "Construction and Structures",
+      "Manufacturing Research & Practices"
+    ],
+    "Chemical, Material & Process": [
+      "Chemical Research",
+      "Chemicals Compounds Study",
+      "Of Surface and Substrates",
+      "Application of Bioprocess"
+    ],
+    "Bio, Agro & Earth/Marine": [
+      "Application of Biology",
+      "Agro Based",
+      "Natural Resources in Water",
+      "Natural Resources on Earth"
+    ]
+  },
+  "questions": [
+    { "id": 1, "text": "I enjoy writing code and developing software applications.", "branchGroup": "Software Design" },
+    { "id": 2, "text": "I am fascinated by how computer networks and systems operate.", "branchGroup": "Software Design" },
+    { "id": 3, "text": "Algorithms and data structures make sense to me.", "branchGroup": "Software Design" },
+    { "id": 4, "text": "I would like to work in the IT industry building software.", "branchGroup": "Software Design" },
+    { "id": 5, "text": "The mechanics of flight and aerodynamics fascinate me.", "branchGroup": "Flying and Mechanics" },
+    { "id": 6, "text": "I want to understand how aircraft engines work.", "branchGroup": "Flying and Mechanics" },
+    { "id": 7, "text": "Designing airplanes and spacecraft is my dream job.", "branchGroup": "Flying and Mechanics" },
+    { "id": 8, "text": "I am interested in the structural design of flying vehicles.", "branchGroup": "Flying and Mechanics" },
+    { "id": 9, "text": "I enjoy learning about manufacturing processes.", "branchGroup": "Manufacturing Research & Practices" },
+    { "id": 10, "text": "Optimizing production lines sounds interesting to me.", "branchGroup": "Manufacturing Research & Practices" },
+    { "id": 11, "text": "I would like to work in a factory setting managing production.", "branchGroup": "Manufacturing Research & Practices" },
+    { "id": 12, "text": "Quality control and industrial engineering appeal to me.", "branchGroup": "Manufacturing Research & Practices" },
+    { "id": 13, "text": "I am interested in electrical circuits and power systems.", "branchGroup": "Application of Electricity & Electronics" },
+    { "id": 14, "text": "Working with electronic devices and microchips sounds exciting.", "branchGroup": "Application of Electricity & Electronics" },
+    { "id": 15, "text": "Telecommunications and signal processing interest me.", "branchGroup": "Application of Electricity & Electronics" },
+    { "id": 16, "text": "I would like to design optical instruments or sensors.", "branchGroup": "Application of Electricity & Electronics" },
+    { "id": 17, "text": "Using engineering to solve biological problems interests me.", "branchGroup": "Application of Biology" },
+    { "id": 18, "text": "I am fascinated by biomedical equipment in hospitals.", "branchGroup": "Application of Biology" },
+    { "id": 19, "text": "Developing biotechnological products sounds appealing.", "branchGroup": "Application of Biology" },
+    { "id": 20, "text": "I would like to work at the intersection of biology and engineering.", "branchGroup": "Application of Biology" },
+    { "id": 21, "text": "I enjoy chemistry and chemical reactions.", "branchGroup": "Chemical Research" },
+    { "id": 22, "text": "Working in a chemical plant sounds like a good career.", "branchGroup": "Chemical Research" },
+    { "id": 23, "text": "Nuclear energy and atomic structures fascinate me.", "branchGroup": "Chemical Research" },
+    { "id": 24, "text": "I would like to research new chemical compounds.", "branchGroup": "Chemical Research" },
+    { "id": 25, "text": "I am interested in the properties of plastics and polymers.", "branchGroup": "Chemicals Compounds Study" },
+    { "id": 26, "text": "Rubber technology and material science appeal to me.", "branchGroup": "Chemicals Compounds Study" },
+    { "id": 27, "text": "I would like to develop new synthetic materials.", "branchGroup": "Chemicals Compounds Study" },
+    { "id": 28, "text": "Working with industrial chemicals sounds interesting.", "branchGroup": "Chemicals Compounds Study" },
+    { "id": 29, "text": "I am interested in the leather processing industry.", "branchGroup": "Application of Bioprocess" },
+    { "id": 30, "text": "Pulp and paper engineering sounds like a viable career.", "branchGroup": "Application of Bioprocess" },
+    { "id": 31, "text": "Textile manufacturing and processing interest me.", "branchGroup": "Application of Bioprocess" },
+    { "id": 32, "text": "I would like to work in bioprocess engineering.", "branchGroup": "Application of Bioprocess" },
+    { "id": 33, "text": "Ships and marine engineering fascinate me.", "branchGroup": "Natural Resources in Water" },
+    { "id": 34, "text": "I would like to design naval and ocean structures.", "branchGroup": "Natural Resources in Water" },
+    { "id": 35, "text": "Oil and petroleum extraction engineering sounds exciting.", "branchGroup": "Natural Resources in Water" },
+    { "id": 36, "text": "Working on offshore rigs appeals to me.", "branchGroup": "Natural Resources in Water" },
+    { "id": 37, "text": "I am interested in ceramic engineering and materials.", "branchGroup": "Of Surface and Substrates" },
+    { "id": 38, "text": "Paint technology and surface coatings interest me.", "branchGroup": "Of Surface and Substrates" },
+    { "id": 39, "text": "Working with substrates and industrial coatings sounds good.", "branchGroup": "Of Surface and Substrates" },
+    { "id": 40, "text": "I would like to research surface materials.", "branchGroup": "Of Surface and Substrates" },
+    { "id": 41, "text": "Agricultural engineering and farming tech appeal to me.", "branchGroup": "Agro Based" },
+    { "id": 42, "text": "Food processing and food technology sound interesting.", "branchGroup": "Agro Based" },
+    { "id": 43, "text": "I would like to develop equipment for farmers.", "branchGroup": "Agro Based" },
+    { "id": 44, "text": "Working in the agro-industrial sector is my goal.", "branchGroup": "Agro Based" },
+    { "id": 45, "text": "I want to build bridges and large structures.", "branchGroup": "Construction and Structures" },
+    { "id": 46, "text": "Architecture and building design fascinate me.", "branchGroup": "Construction and Structures" },
+    { "id": 47, "text": "Civil engineering projects like highways excite me.", "branchGroup": "Construction and Structures" },
+    { "id": 48, "text": "I would like to work in the construction industry.", "branchGroup": "Construction and Structures" },
+    { "id": 49, "text": "I enjoy working with machines and mechanical tools.", "branchGroup": "Machines & Tools" },
+    { "id": 50, "text": "Automobile engineering and car design appeal to me.", "branchGroup": "Machines & Tools" },
+    { "id": 51, "text": "Robotics and automation are fields I want to enter.", "branchGroup": "Machines & Tools" },
+    { "id": 52, "text": "I would like to design mechanical systems and engines.", "branchGroup": "Machines & Tools" },
+    { "id": 53, "text": "Environmental engineering and sustainability interest me.", "branchGroup": "Natural Resources on Earth" },
+    { "id": 54, "text": "Mining engineering and earth resource extraction sound exciting.", "branchGroup": "Natural Resources on Earth" },
+    { "id": 55, "text": "Metallurgical engineering and studying metals appeal to me.", "branchGroup": "Natural Resources on Earth" },
+    { "id": 56, "text": "I would like to work in material science engineering.", "branchGroup": "Natural Resources on Earth" }
+  ]
+}
+
+02_engineering_branch_selector.scorer.ts
+TypeScript
+
+import data from "./02_engineering_branch_selector.json";
+
+export type EngineeringPotentialLevel =
+  | "Very High"
+  | "High"
+  | "Above Average"
+  | "Average"
+  | "Below Average"
+  | "Very Low";
+
+export function getPotentialLevel(scoreOutOf20: number): EngineeringPotentialLevel {
+  const p = scoreOutOf20 / 20;
+  if (p >= 0.8) return "Very High";
+  if (p >= 0.65) return "High";
+  if (p >= 0.5) return "Above Average";
+  if (p >= 0.35) return "Average";
+  if (p >= 0.2) return "Below Average";
+  return "Very Low";
+}
+
+export function scoreEngineeringBranchSelector(answers: Array<number | null>) {
+  const groupScores: Record<string, number> = {};
+  Object.keys(data.branches).forEach((g) => {
+    groupScores[g] = 0;
+  });
+
+  data.questions.forEach((q, idx) => {
+    const val = answers[idx];
+    if (typeof val === "number" && val >= 1 && val <= 5) {
+      groupScores[q.branchGroup] += val;
+    }
+  });
+
+  const rankedGroups = Object.entries(groupScores)
+    .sort((a, b) => b[1] - a[1])
+    .map(([group, score]) => ({
+      group,
+      score,
+      maxScore: 20,
+      potentialPct: Math.round((score / 20) * 100),
+      level: getPotentialLevel(score),
+      branches: data.branches[group] ?? [],
+    }));
+
+  const sectorScores = Object.entries(data.sectors).map(([sector, groups]) => {
+    const raw = groups.reduce((acc, g) => acc + (groupScores[g] || 0), 0);
+    const max = groups.length * 20;
+    return {
+      sector,
+      raw,
+      max,
+      percentage: Math.round((raw / max) * 100),
+      groups,
+    };
+  });
+
+  return { groupScores, rankedGroups, sectorScores };
+}
+
+3. Humanities Career Selector (76 Questions · 19 Clusters)
+03_humanities_career_selector.json
+JSON
+
+{
+  "testId": "humanities-career-selector",
+  "title": "Humanities Career Selector",
+  "questionCount": 76,
+  "scale": [
+    "Strongly Disagree",
+    "Disagree",
+    "Neutral",
+    "Agree",
+    "Strongly Agree"
+  ],
+  "publicServiceClusters": [
+    "Teaching and Education Related",
+    "Social Service Related",
+    "Public Administration Related",
+    "Organizing Skills Related",
+    "Management Related",
+    "Law Related",
+    "History Related",
+    "Geography Related",
+    "Economics Related",
+    "Civil Education Related"
+  ],
+  "creativeClusters": [
+    "Physiology and Sports Related",
+    "Mass Media Related",
+    "Languages Related",
+    "Journalism",
+    "Industrial Design Related",
+    "Hospitality - Travel and Tourism Related",
+    "Hospitality - Hotel Industry Related",
+    "Computer Related Designing",
+    "Beauty Related"
+  ],
+  "clusters": {
+    "Teaching and Education Related": {
+      "careers": [
+        "Nursery or Pre-Primary Teacher",
+        "Primary, Middle School, Secondary and Senior Secondary Teacher",
+        "Lecturer and Professor",
+        "Institute Trainer",
+        "Tutor",
+        "Coaching Centre Trainer",
+        "Academic Head or Principal"
+      ],
+      "work": "Government or private schools, colleges, education companies and NGOs, institutes and coaching centres"
+    },
+    "Social Service Related": {
+      "careers": [
+        "Teacher and Professor",
+        "Clinical Psychologist",
+        "Social Workers",
+        "Relationship Counselor",
+        "Mental Health Professional",
+        "Career Counselor"
+      ],
+      "work": "Schools, colleges, hospitals, NGOs, government and defense departments, industries, training companies"
+    },
+    "Public Administration Related": {
+      "careers": [
+        "Indian Administrative Services",
+        "Police",
+        "Protective",
+        "Revenue",
+        "Foreign Services",
+        "Railway Services"
+      ],
+      "work": "Public service departments, State or Central Government departments"
+    },
+    "Physiology and Sports Related": {
+      "careers": [
+        "Coach",
+        "Player",
+        "Physical Educationist",
+        "Physiotherapist",
+        "Gym Trainer",
+        "Yoga Trainer",
+        "Alternate Medicine Therapist"
+      ],
+      "work": "Schools, colleges and training institutes; opportunities to represent at national, state and district level"
+    },
+    "Organizing Skills Related": {
+      "careers": [
+        "Librarian",
+        "Documentation Officers"
+      ],
+      "work": "Public and school/college libraries, documentation work in any office"
+    },
+    "Management Related": {
+      "careers": [
+        "Human Resource Manager",
+        "Operations Manager",
+        "Finance Manager",
+        "Sales and Marketing Manager"
+      ],
+      "work": "Specific management jobs in corporations — manufacturing, IT, insurance, banking, services"
+    },
+    "Mass Media Related": {
+      "careers": [
+        "Radio and TV Anchoring",
+        "News Reading",
+        "Theater Stage and Voice Over Artist",
+        "Public Relations",
+        "Photography",
+        "Advertisement",
+        "Online Media",
+        "Video and Audio Editor",
+        "Camera and Light Professional",
+        "Sound Technician"
+      ],
+      "work": "Media and entertainment channels, radio, news channels, magazines, studios and theaters"
+    },
+    "Law Related": {
+      "careers": [
+        "Lawyer — Civil, Marital, Family, Corporate, Tax, Criminal and Judge"
+      ],
+      "work": "Legal firms, State, District, High Court and Supreme Court"
+    },
+    "Languages Related": {
+      "careers": [
+        "Linguist",
+        "Translator",
+        "Interpreter",
+        "News Reader",
+        "Bilingual Educator",
+        "Copy Writer and Editor",
+        "Grant and Proposal Writer",
+        "Professor",
+        "Teacher and Trainer",
+        "Public Relations",
+        "Publication",
+        "Research"
+      ],
+      "work": "Diplomat assistance services, Investigation Bureau, publishing houses, newspapers and magazines, documentation departments"
+    },
+    "Journalism": {
+      "careers": [
+        "Journalist – Print or Electronic",
+        "Reporter",
+        "Editor",
+        "Copy Writer",
+        "Screen Play Writer",
+        "Content Writer"
+      ],
+      "work": "Radio, newspapers, magazines, news channels, information blogs and websites"
+    },
+    "Industrial Design Related": {
+      "careers": [
+        "Fashion Designer",
+        "Textile Designer",
+        "Knitwear Designer",
+        "Accessory Designer",
+        "Jewellery Designer",
+        "Interior Designer"
+      ],
+      "work": "Specific industries for specific roles, teaching in vocational colleges"
+    },
+    "Hospitality - Travel and Tourism Related": {
+      "careers": [
+        "Travel Agent",
+        "Tourism Manager",
+        "Logistics Manager",
+        "Transportation Support",
+        "Airhostess",
+        "Cabin Crew",
+        "Customer Service Manager",
+        "Travel Desk Officer",
+        "Event Manager"
+      ],
+      "work": "Tourism companies, airlines, cruise ships, travel agencies, government transport departments, amusement parks, hotels, malls"
+    },
+    "Hospitality - Hotel Industry Related": {
+      "careers": [
+        "Hotel Manager",
+        "Facility Maintenance",
+        "Chef",
+        "Food and Beverage Specialist",
+        "Cleaning and Housekeeping In Charges",
+        "Restaurant and Bar In Charge"
+      ],
+      "work": "Hotels, motels, restaurants, cafes, resorts, cruises and clubs; teaching in hotel management colleges"
+    },
+    "History Related": {
+      "careers": [
+        "Historian",
+        "Archaeologist",
+        "Anthropologist",
+        "Museum Curator",
+        "History Teacher and Professor"
+      ],
+      "work": "Schools and colleges, museums, heritage preservation projects, archaeological and anthropological departments"
+    },
+    "Geography Related": {
+      "careers": [
+        "Geographer",
+        "Teacher and Professor",
+        "Cartographer",
+        "Surveyors",
+        "Urban and Rural Planner",
+        "GIS Specialist",
+        "Climatologist",
+        "Environment Specialist"
+      ],
+      "work": "Population survey organizations, environmental projects, geological departments, weather forecast departments, schools and colleges"
+    },
+    "Economics Related": {
+      "careers": [
+        "Economist",
+        "Activist",
+        "Reformer",
+        "Researcher",
+        "Journalist",
+        "Investment Advisor and Financial Analyst",
+        "Teacher and Professor"
+      ],
+      "work": "Banks, finance companies, schools and colleges, media, NGOs"
+    },
+    "Computer Related Designing": {
+      "careers": [
+        "Web Designer",
+        "Graphic Designer",
+        "Animator",
+        "Game Designer",
+        "Illustrator",
+        "Multimedia Designer"
+      ],
+      "work": "IT and technology companies, audio-visual design studios, multimedia and mobile gaming companies"
+    },
+    "Civil Education Related": {
+      "careers": [
+        "Activist",
+        "Reformer",
+        "Researcher",
+        "Journalist",
+        "Philosopher",
+        "Critic and Political Analyst",
+        "Teacher and Professor"
+      ],
+      "work": "News agencies, NGOs, governing bodies, schools and colleges"
+    },
+    "Beauty Related": {
+      "careers": [
+        "Beautician",
+        "Hair Stylist",
+        "Cosmetologist",
+        "Life Style Consultant"
+      ],
+      "work": "Beauty parlors, movie and theater industry, setting up your own enterprise"
+    }
+  },
+  "questions": [
+    { "id": 1, "text": "I would love to teach in a primary or secondary school.", "cluster": "Teaching and Education Related" },
+    { "id": 2, "text": "Becoming a college professor is my dream.", "cluster": "Teaching and Education Related" },
+    { "id": 3, "text": "Working as a trainer in a coaching center appeals to me.", "cluster": "Teaching and Education Related" },
+    { "id": 4, "text": "I am interested in academic administration and leadership.", "cluster": "Teaching and Education Related" },
+    { "id": 5, "text": "I want to work as a social worker or relationship counselor.", "cluster": "Social Service Related" },
+    { "id": 6, "text": "Mental health and clinical psychology interest me.", "cluster": "Social Service Related" },
+    { "id": 7, "text": "I would like to work for an NGO.", "cluster": "Social Service Related" },
+    { "id": 8, "text": "Career counseling is a profession I'd enjoy.", "cluster": "Social Service Related" },
+    { "id": 9, "text": "I aspire to join the Indian Administrative Services (IAS).", "cluster": "Public Administration Related" },
+    { "id": 10, "text": "Working in police or revenue services appeals to me.", "cluster": "Public Administration Related" },
+    { "id": 11, "text": "I am interested in foreign services and diplomacy.", "cluster": "Public Administration Related" },
+    { "id": 12, "text": "Railway and public service departments sound like good careers.", "cluster": "Public Administration Related" },
+    { "id": 13, "text": "I want to become a sports coach or physical educationist.", "cluster": "Physiology and Sports Related" },
+    { "id": 14, "text": "Physiotherapy and gym training interest me.", "cluster": "Physiology and Sports Related" },
+    { "id": 15, "text": "I would like to work as a yoga trainer.", "cluster": "Physiology and Sports Related" },
+    { "id": 16, "text": "Alternate medicine therapy is a field I want to explore.", "cluster": "Physiology and Sports Related" },
+    { "id": 17, "text": "I enjoy organizing books and managing libraries.", "cluster": "Organizing Skills Related" },
+    { "id": 18, "text": "Documentation and record-keeping work appeals to me.", "cluster": "Organizing Skills Related" },
+    { "id": 19, "text": "I would like to work as an archivist.", "cluster": "Organizing Skills Related" },
+    { "id": 20, "text": "Managing information systems in offices sounds interesting.", "cluster": "Organizing Skills Related" },
+    { "id": 21, "text": "I want to work in Human Resource management.", "cluster": "Management Related" },
+    { "id": 22, "text": "Operations and finance management appeal to me.", "cluster": "Management Related" },
+    { "id": 23, "text": "I would enjoy a career in sales and marketing management.", "cluster": "Management Related" },
+    { "id": 24, "text": "Managing corporate operations sounds like a good career.", "cluster": "Management Related" },
+    { "id": 25, "text": "I want to work in radio or TV anchoring.", "cluster": "Mass Media Related" },
+    { "id": 26, "text": "News reading and theater voice-over work appeal to me.", "cluster": "Mass Media Related" },
+    { "id": 27, "text": "I am interested in photography and advertisement.", "cluster": "Mass Media Related" },
+    { "id": 28, "text": "Video and audio editing for media sounds exciting.", "cluster": "Mass Media Related" },
+    { "id": 29, "text": "I want to become a lawyer.", "cluster": "Law Related" },
+    { "id": 30, "text": "Civil and family law interest me.", "cluster": "Law Related" },
+    { "id": 31, "text": "Corporate and tax law are fields I'd like to practice.", "cluster": "Law Related" },
+    { "id": 32, "text": "I aspire to be a judge.", "cluster": "Law Related" },
+    { "id": 33, "text": "I would love to work as a translator or interpreter.", "cluster": "Languages Related" },
+    { "id": 34, "text": "Bilingual education and teaching languages appeal to me.", "cluster": "Languages Related" },
+    { "id": 35, "text": "I am interested in writing grant proposals and publications.", "cluster": "Languages Related" },
+    { "id": 36, "text": "Linguistics and language research fascinate me.", "cluster": "Languages Related" },
+    { "id": 37, "text": "I want to work as a reporter for a newspaper.", "cluster": "Journalism" },
+    { "id": 38, "text": "Editing and copywriting are skills I want to pursue.", "cluster": "Journalism" },
+    { "id": 39, "text": "Writing screenplays or content for websites sounds exciting.", "cluster": "Journalism" },
+    { "id": 40, "text": "Investigative journalism and news analysis interest me.", "cluster": "Journalism" },
+    { "id": 41, "text": "I have a keen interest in fashion and textile design.", "cluster": "Industrial Design Related" },
+    { "id": 42, "text": "Designing jewelry or accessories appeals to me.", "cluster": "Industrial Design Related" },
+    { "id": 43, "text": "I would enjoy working as an interior designer.", "cluster": "Industrial Design Related" },
+    { "id": 44, "text": "Creating industrial product designs is fascinating.", "cluster": "Industrial Design Related" },
+    { "id": 45, "text": "I want to work in the travel and tourism industry.", "cluster": "Hospitality - Travel and Tourism Related" },
+    { "id": 46, "text": "Managing logistics and transportation sounds like a good career.", "cluster": "Hospitality - Travel and Tourism Related" },
+    { "id": 47, "text": "I would enjoy working as an event manager.", "cluster": "Hospitality - Travel and Tourism Related" },
+    { "id": 48, "text": "Working as cabin crew or customer service manager appeals to me.", "cluster": "Hospitality - Travel and Tourism Related" },
+    { "id": 49, "text": "I am interested in hotel management.", "cluster": "Hospitality - Hotel Industry Related" },
+    { "id": 50, "text": "Food and beverage service management excites me.", "cluster": "Hospitality - Hotel Industry Related" },
+    { "id": 51, "text": "I would like to work in housekeeping or facility maintenance.", "cluster": "Hospitality - Hotel Industry Related" },
+    { "id": 52, "text": "Managing a restaurant or bar sounds like a career I'd enjoy.", "cluster": "Hospitality - Hotel Industry Related" },
+    { "id": 53, "text": "I am fascinated by ancient history and archaeology.", "cluster": "History Related" },
+    { "id": 54, "text": "Working in a museum as a curator is my dream.", "cluster": "History Related" },
+    { "id": 55, "text": "Anthropology and the study of the human past interest me.", "cluster": "History Related" },
+    { "id": 56, "text": "Heritage preservation projects sound appealing.", "cluster": "History Related" },
+    { "id": 57, "text": "I enjoy studying maps and geographical formations.", "cluster": "Geography Related" },
+    { "id": 58, "text": "Urban and rural planning appeal to me.", "cluster": "Geography Related" },
+    { "id": 59, "text": "GIS and climatology are fields I want to explore.", "cluster": "Geography Related" },
+    { "id": 60, "text": "Environmental surveying sounds like an important career.", "cluster": "Geography Related" },
+    { "id": 61, "text": "I want to work as an economist or financial analyst.", "cluster": "Economics Related" },
+    { "id": 62, "text": "Economic research and activism interest me.", "cluster": "Economics Related" },
+    { "id": 63, "text": "I would like to write about economic policies as a journalist.", "cluster": "Economics Related" },
+    { "id": 64, "text": "Teaching economics at a college level is my goal.", "cluster": "Economics Related" },
+    { "id": 65, "text": "I enjoy designing websites and user interfaces.", "cluster": "Computer Related Designing" },
+    { "id": 66, "text": "Graphic design and illustration are skills I want to develop.", "cluster": "Computer Related Designing" },
+    { "id": 67, "text": "I am interested in animation and game design.", "cluster": "Computer Related Designing" },
+    { "id": 68, "text": "Creating multimedia content feels like a great career path.", "cluster": "Computer Related Designing" },
+    { "id": 69, "text": "I want to work as a political analyst or activist.", "cluster": "Civil Education Related" },
+    { "id": 70, "text": "Philosophy and social reform are causes I care about.", "cluster": "Civil Education Related" },
+    { "id": 71, "text": "I would like to research civil society and governance.", "cluster": "Civil Education Related" },
+    { "id": 72, "text": "Teaching civics and social sciences appeals to me.", "cluster": "Civil Education Related" },
+    { "id": 73, "text": "I am interested in cosmetology and life style consulting.", "cluster": "Beauty Related" },
+    { "id": 74, "text": "Hair styling and makeup artistry excite me.", "cluster": "Beauty Related" },
+    { "id": 75, "text": "I would like to work in the movie or theater industry doing makeup.", "cluster": "Beauty Related" },
+    { "id": 76, "text": "Opening my own beauty enterprise sounds like a great plan.", "cluster": "Beauty Related" }
+  ]
+}
+
+03_humanities_career_selector.scorer.ts
+TypeScript
+
+import data from "./03_humanities_career_selector.json";
+
+export type HumanitiesTier = "High" | "Medium" | "Low";
+
+export function scoreHumanitiesCareerSelector(answers: Array<number | null>) {
+  const clusterScores: Record<string, number> = {};
+  Object.keys(data.clusters).forEach((c) => {
+    clusterScores[c] = 0;
+  });
+
+  data.questions.forEach((q, idx) => {
+    const val = answers[idx];
+    if (typeof val === "number" && val >= 1 && val <= 5) {
+      clusterScores[q.cluster] += val;
+    }
+  });
+
+  const sorted = Object.entries(clusterScores).sort((a, b) => b[1] - a[1]);
+  const third = Math.floor(sorted.length / 3);
+  const tiers: Record<string, HumanitiesTier> = {};
+  sorted.forEach(([c], i) => {
+    tiers[c] = i < third ? "High" : i < third * 2 ? "Medium" : "Low";
+  });
+
+  let pubSum = 0;
+  let creSum = 0;
+  for (const [cluster, raw] of Object.entries(clusterScores)) {
+    if (data.publicServiceClusters.includes(cluster)) pubSum += raw;
+    else creSum += raw;
+  }
+
+  const total = pubSum + creSum || 1;
+  const publicServicePct = Math.round((pubSum / total) * 100);
+  const creativePct = 100 - publicServicePct;
+
+  return {
+    clusterScores,
+    tiers,
+    rankedClusters: sorted.map(([cluster, score]) => ({
+      cluster,
+      score,
+      maxScore: 20,
+      percentage: Math.round((score / 20) * 100),
+      tier: tiers[cluster],
+      domain: data.publicServiceClusters.includes(cluster) ? "Public Service & Management" : "Creative, Media & Applied Arts",
+      ...(data.clusters[cluster] ?? { careers: [], work: "" }),
+    })),
+    preferredDomain: pubSum >= creSum ? "Public Service & Management" : "Creative, Media & Applied Arts",
+    publicServicePct,
+    creativePct,
+  };
+}
+
+4. Ideal Career Test (182 Questions · 7 Sections · RIASEC + Big Five + Motivators + Aptitude)
+04_ideal_career_test.json
+JSON
+
+{
+  "testId": "ideal-career-test",
+  "title": "Ideal Career Test - Psychometric & Aptitude Assessment",
+  "questionCount": 182,
+  "sections": {
+    "1": "SELF IDENTIFICATION",
+    "2": "WORK SITUATIONS",
+    "3": "INCOMPLETE SEQUENCE",
+    "4": "IDENTICAL CODES",
+    "5": "LOGICAL SCENARIOS",
+    "6": "IMPORTANT FACTOR",
+    "7": "SITUATIONAL EXPLORATION"
+  },
+  "careerMap": {
+    "R": {
+      "title": "Engineering & Technology",
+      "desc": "Mechanical, civil, computer engineering, software development, and technical trades.",
+      "jobs": ["Software Developer", "Mechanical Engineer", "Civil Engineer", "Architect", "Pilot", "Robotics Technician", "Construction Manager", "Automotive Engineer"]
+    },
+    "I": {
+      "title": "Science & Research",
+      "desc": "Scientific research, laboratory work, data science, and medical analysis.",
+      "jobs": ["Biologist", "Research Scientist", "Data Analyst", "Chemist", "Physicist", "Forensic Investigator", "Astronomer", "Statistician"]
+    },
+    "A": {
+      "title": "Arts, Design & Media",
+      "desc": "Creative expression through visual arts, graphic design, writing, and media.",
+      "jobs": ["Graphic Designer", "UX/UI Designer", "Author / Writer", "Animator", "Photographer", "Interior Designer", "Film Director", "Fashion Designer"]
+    },
+    "S": {
+      "title": "Health Science & Social Service",
+      "desc": "Healthcare, teaching, counseling, therapy, and community support.",
+      "jobs": ["Doctor / Physician", "Clinical Psychologist", "Teacher / Educator", "Physical Therapist", "Social Worker", "Veterinarian", "Nurse"]
+    },
+    "E": {
+      "title": "Business & Leadership",
+      "desc": "Management, entrepreneurship, marketing, law, and corporate strategy.",
+      "jobs": ["Business Administrator", "Marketing Director", "Lawyer", "Entrepreneur", "Event Manager", "Project Leader", "Public Relations Manager"]
+    },
+    "C": {
+      "title": "Finance & Administration",
+      "desc": "Accounting, banking, financial planning, and organizational operations.",
+      "jobs": ["Chartered Accountant", "Financial Analyst", "Banker", "Auditor", "Data Manager", "Logistics Specialist", "Compliance Officer"]
+    }
+  },
+  "questionBank": {
+    "1": [
+      { "id": "q1", "text": "Do you prefer going to a party over staying quietly at home?", "options": ["Yes", "No"], "scoring": { "bigFive": { "extraversion": { "Yes": 1, "No": 0 } } } },
+      { "id": "q2", "text": "Is it important to you that people around you respect and like you?", "options": ["Yes", "No"], "scoring": { "bigFive": { "agreeableness": { "Yes": 1, "No": 0 } } } },
+      { "id": "q3", "text": "Do you quickly offer help or advice when someone asks for it?", "options": ["Yes", "No"], "scoring": { "bigFive": { "conscientiousness": { "Yes": 1, "No": 0 } } } },
+      { "id": "q4", "text": "Would your friends describe you as talkative and friendly?", "options": ["Yes", "No"], "scoring": { "bigFive": { "extraversion": { "Yes": 1, "No": 0 } } } },
+      { "id": "q5", "text": "Do you enjoy lighthearted pranks or funny jokes?", "options": ["Yes", "No"], "scoring": { "bigFive": { "extraversion": { "Yes": 1, "No": 0 } } } },
+      { "id": "q6", "text": "Do you like starting conversations with people you do not know well?", "options": ["Yes", "No"], "scoring": { "bigFive": { "extraversion": { "Yes": 1, "No": 0 } } } },
+      { "id": "q7", "text": "Does it upset you if someone cuts in line in front of you?", "options": ["Yes", "No"], "scoring": { "bigFive": { "agreeableness": { "Yes": 0, "No": 1 } } } },
+      { "id": "q8", "text": "Would you speak up if someone breaks a clear rule in public?", "options": ["Yes", "No"], "scoring": { "bigFive": { "conscientiousness": { "Yes": 1, "No": 0 } } } },
+      { "id": "q9", "text": "Do you usually complete your work without making a plan in advance?", "options": ["Yes", "No"], "scoring": { "bigFive": { "conscientiousness": { "Yes": 0, "No": 1 } } } },
+      { "id": "q10", "text": "Do you enjoy organizing trips or meetups for your group of friends?", "options": ["Yes", "No"], "scoring": { "bigFive": { "extraversion": { "Yes": 1, "No": 0 } } } },
+      { "id": "q11", "text": "Do you easily get deeply focused while watching TV or videos?", "options": ["Yes", "No"], "scoring": { "bigFive": { "openness": { "Yes": 0, "No": 1 } } } },
+      { "id": "q12", "text": "Do you work better when you are part of a team rather than working alone?", "options": ["Yes", "No"], "scoring": { "riasec": { "S": { "Yes": 1, "No": 0 } } } },
+      { "id": "q13", "text": "Are you usually the first person at home to answer the phone or door?", "options": ["Yes", "No"], "scoring": { "bigFive": { "extraversion": { "Yes": 1, "No": 0 } } } },
+      { "id": "q14", "text": "Do you share your feelings easily with your family and close friends?", "options": ["Yes", "No"], "scoring": { "bigFive": { "agreeableness": { "Yes": 1, "No": 0 } } } },
+      { "id": "q15", "text": "Do you often make decisions quickly based on your instincts?", "options": ["Yes", "No"], "scoring": { "bigFive": { "openness": { "Yes": 1, "No": 0 } } } },
+      { "id": "q16", "text": "Do you express your emotions openly when you feel happy or upset?", "options": ["Yes", "No"], "scoring": { "bigFive": { "stability": { "Yes": 0, "No": 1 } } } },
+      { "id": "q17", "text": "Do you prefer a flexible daily routine instead of a strict schedule?", "options": ["Yes", "No"], "scoring": { "bigFive": { "conscientiousness": { "Yes": 0, "No": 1 } } } },
+      { "id": "q18", "text": "Does doing experiments in a science laboratory sound uninteresting to you?", "options": ["Yes", "No"], "scoring": { "riasec": { "I": { "Yes": 0, "No": 1 } } } },
+      { "id": "q19", "text": "Are Math and Science among your least favorite school subjects?", "options": ["Yes", "No"], "scoring": { "riasec": { "I": { "Yes": 0, "No": 1 } } } },
+      { "id": "q20", "text": "Do you gladly accept responsibilities given to you at home or school?", "options": ["Yes", "No"], "scoring": { "bigFive": { "conscientiousness": { "Yes": 1, "No": 0 } } } },
+      { "id": "q21", "text": "Do you enjoy reading stories, writing, or trying creative arts?", "options": ["Yes", "No"], "scoring": { "riasec": { "A": { "Yes": 1, "No": 0 } } } },
+      { "id": "q22", "text": "Is it easy for you to admit when you are feeling sad or worried?", "options": ["Yes", "No"], "scoring": { "bigFive": { "agreeableness": { "Yes": 1, "No": 0 } } } },
+      { "id": "q23", "text": "Are your daily choices driven mostly by your heart rather than logic?", "options": ["Yes", "No"], "scoring": { "bigFive": { "stability": { "Yes": 0, "No": 1 } } } },
+      { "id": "q24", "text": "Does your mood change quickly throughout the day?", "options": ["Yes", "No"], "scoring": { "bigFive": { "stability": { "Yes": 0, "No": 1 } } } },
+      { "id": "q25", "text": "Is making new friends a simple and natural process for you?", "options": ["Yes", "No"], "scoring": { "bigFive": { "extraversion": { "Yes": 1, "No": 0 } } } },
+      { "id": "q26", "text": "Are you comfortable talking about personal feelings in group discussions?", "options": ["Yes", "No"], "scoring": { "bigFive": { "extraversion": { "Yes": 1, "No": 0 } } } },
+      { "id": "q27", "text": "Do you enjoy thinking about creative ideas, art, or literature?", "options": ["Yes", "No"], "scoring": { "riasec": { "A": { "Yes": 1, "No": 0 } } } },
+      { "id": "q28", "text": "Do you usually finish school projects right before the deadline?", "options": ["Yes", "No"], "scoring": { "bigFive": { "conscientiousness": { "Yes": 0, "No": 1 } } } }
+    ],
+    "2": [
+      { "id": "q29", "text": "Would you enjoy a career writing articles for newspapers or online magazines?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "A": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q30", "text": "Would you enjoy managing the daily operations of a company or business?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "E": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q31", "text": "Would you enjoy writing investigative reports on current world issues?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "I": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q32", "text": "Would you enjoy performing on stage in plays, theater, or movies?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "A": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q33", "text": "Would you enjoy designing modern clothes or fashion collections?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "A": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q34", "text": "Would you enjoy playing sports professionally as part of an official team?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "R": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q35", "text": "Would you enjoy repairing electrical tools or fixing broken machinery?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "R": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q36", "text": "Would you enjoy running community programs to support people in need?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "S": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q37", "text": "Would you enjoy investigating crime scenes and searching for scientific evidence?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "I": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q38", "text": "Would you enjoy speaking in public to persuade people to donate to charity?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "E": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q39", "text": "Would you enjoy writing software programs or creating mobile applications?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "I": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q40", "text": "Would you enjoy teaching and guiding young students in a classroom?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "S": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q41", "text": "Would you enjoy studying ancient history and translating old manuscripts?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "I": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q42", "text": "Would you enjoy caring for sick or injured patients in a hospital?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "S": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q43", "text": "Would you enjoy editing articles and reviewing books for publication?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "A": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q44", "text": "Would you enjoy operating heavy construction equipment or industrial machines?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "R": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q45", "text": "Would you enjoy decorating room interiors and painting artistic murals?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "A": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q46", "text": "Would you enjoy serving in the military or border security forces?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "R": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q47", "text": "Would you enjoy working as a counselor to support people through personal problems?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "S": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q48", "text": "Would you enjoy joining a scientific space mission to explore other planets?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "I": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q49", "text": "Would you enjoy leading a project team to deliver business results?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "E": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q50", "text": "Would you enjoy organizing musical events or playing instruments professionally?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "A": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q51", "text": "Would you enjoy supervising construction sites for bridges and highways?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "R": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } },
+      { "id": "q52", "text": "Would you enjoy analyzing scientific clues in a forensics laboratory?", "options": ["Yes, I would love to", "Maybe", "Never"], "scoring": { "riasec": { "I": { "Yes, I would love to": 2, "Maybe": 1, "Never": 0 } } } }
+    ],
+    "3": [
+      { "id": "q53", "text": "Find the missing number in this sequence: 2, 4, 8, 16, [ ? ]", "options": ["20", "24", "32", "64"], "correct": "32", "aptitude": "numerical" },
+      { "id": "q54", "text": "Find the missing number in this sequence: 5, 7, 9, 11, [ ? ]", "options": ["12", "13", "14", "15"], "correct": "13", "aptitude": "numerical" },
+      { "id": "q55", "text": "Find the missing number in this sequence: 3, 6, 9, 12, [ ? ]", "options": ["14", "15", "16", "18"], "correct": "15", "aptitude": "numerical" },
+      { "id": "q56", "text": "Find the missing number in this sequence: 100, 50, 25, [ ? ]", "options": ["10", "12.5", "15", "20"], "correct": "12.5", "aptitude": "numerical" },
+      { "id": "q57", "text": "Find the missing number in this sequence: 1, 4, 9, 16, 25, [ ? ]", "options": ["30", "36", "42", "49"], "correct": "36", "aptitude": "numerical" },
+      { "id": "q58", "text": "Find the missing number in this sequence: 7, 14, 21, 28, 35, [ ? ]", "options": ["40", "42", "44", "48"], "correct": "42", "aptitude": "numerical" },
+      { "id": "q59", "text": "Find the missing number in this sequence: 10, 20, 40, 80, [ ? ]", "options": ["100", "120", "160", "200"], "correct": "160", "aptitude": "numerical" },
+      { "id": "q60", "text": "Find the missing number in this sequence: 4, 8, 12, 16, 20, 24, [ ? ]", "options": ["26", "28", "30", "32"], "correct": "28", "aptitude": "numerical" },
+      { "id": "q61", "text": "Find the missing number in this sequence: 50, 45, 40, 35, 30, [ ? ]", "options": ["20", "24", "25", "28"], "correct": "25", "aptitude": "numerical" }
+    ],
+    "4": [
+      { "id": "q62", "code": "MASTER CODE: KP-9042-8X", "text": "Which option below is EXACTLY IDENTICAL to the master code above?", "options": ["KP-9024-8X", "KP-9042-8X", "KQ-9042-8X", "KP-9042-B8X"], "correct": "KP-9042-8X", "aptitude": "acuteness" },
+      { "id": "q63", "code": "MASTER CODE: 8841-AB-99", "text": "Which option below is EXACTLY IDENTICAL to the master code above?", "options": ["8841-AB-99", "8814-AB-99", "8841-BA-99", "8841-AB-90"], "correct": "8841-AB-99", "aptitude": "acuteness" },
+      { "id": "q64", "code": "MASTER CODE: RX-3091-M2", "text": "Which option below is EXACTLY IDENTICAL to the master code above?", "options": ["RX-3019-M2", "RX-3091-N2", "RX-3091-M2", "PX-3091-M2"], "correct": "RX-3091-M2", "aptitude": "acuteness" },
+      { "id": "q65", "code": "MASTER CODE: 7720-QV-14", "text": "Which option below is EXACTLY IDENTICAL to the master code above?", "options": ["7720-QV-41", "7720-QV-14", "7702-QV-14", "7720-OU-14"], "correct": "7720-QV-14", "aptitude": "acuteness" },
+      { "id": "q66", "code": "MASTER CODE: BL-5582-ZK", "text": "Which option below is EXACTLY IDENTICAL to the master code above?", "options": ["BL-5582-ZK", "BL-5852-ZK", "DL-5582-ZK", "BL-5582-XK"], "correct": "BL-5582-ZK", "aptitude": "acuteness" },
+      { "id": "q67", "code": "MASTER CODE: 9012-HT-44", "text": "Which option below is EXACTLY IDENTICAL to the master code above?", "options": ["9021-HT-44", "9012-TH-44", "9012-HT-44", "9012-HT-41"], "correct": "9012-HT-44", "aptitude": "acuteness" },
+      { "id": "q68", "code": "MASTER CODE: CX-4409-LP", "text": "Which option below is EXACTLY IDENTICAL to the master code above?", "options": ["CX-4409-LP", "CX-4049-LP", "CY-4409-LP", "CX-4409-PL"], "correct": "CX-4409-LP", "aptitude": "acuteness" },
+      { "id": "q69", "code": "MASTER CODE: 3310-WB-88", "text": "Which option below is EXACTLY IDENTICAL to the master code above?", "options": ["3301-WB-88", "3310-BW-88", "3310-WB-88", "3310-WB-89"], "correct": "3310-WB-88", "aptitude": "acuteness" },
+      { "id": "q70", "code": "MASTER CODE: MJ-6173-RT", "text": "Which option below is EXACTLY IDENTICAL to the master code above?", "options": ["MJ-6137-RT", "NJ-6173-RT", "MJ-6173-RT", "MJ-6173-TR"], "correct": "MJ-6173-RT", "aptitude": "acuteness" }
+    ],
+    "5": [
+      { "id": "q71", "text": "Dog is to Puppy as Sheep is to ___?", "options": ["Calf", "Goat", "Lamb", "Flock"], "correct": "Lamb", "aptitude": "critical" },
+      { "id": "q72", "text": "Pebble is to Beach as Tree is to ___?", "options": ["Forest", "Shore", "Hedge", "Road"], "correct": "Forest", "aptitude": "critical" },
+      { "id": "q73", "text": "Dawn is to Noon as Dusk is to ___?", "options": ["Night", "Midnight", "Darkness", "Afternoon"], "correct": "Night", "aptitude": "critical" },
+      { "id": "q74", "text": "Cat is to Fur as Fish is to ___?", "options": ["Scales", "Tail", "Fins", "Water"], "correct": "Scales", "aptitude": "critical" },
+      { "id": "q75", "text": "Cat is to Paw as Horse is to ___?", "options": ["Tail", "Mane", "Shoe", "Hoof"], "correct": "Hoof", "aptitude": "critical" },
+      { "id": "q76", "text": "Choose the highest degree word from the options below:", "options": ["Large", "Larger", "Largest", "Super Large"], "correct": "Largest", "aptitude": "verbal" },
+      { "id": "q77", "text": "Which word in the list below is a preposition?", "options": ["Location", "In", "Position", "Outside"], "correct": "In", "aptitude": "verbal" },
+      { "id": "q78", "text": "Select the word with the correct spelling:", "options": ["Permisible", "Permissible", "Permissable", "Permisable"], "correct": "Permissible", "aptitude": "verbal" },
+      { "id": "q79", "text": "Select the word with the correct spelling:", "options": ["Easliey", "Easely", "Easaly", "Easily"], "correct": "Easily", "aptitude": "verbal" },
+      { "id": "q80", "text": "What is 12 multiplied by 12?", "options": ["132", "144", "120", "148"], "correct": "144", "aptitude": "numerical" },
+      { "id": "q81", "text": "What is 376 divided by 100?", "options": ["37.6", "3.76", "376", "0.376"], "correct": "3.76", "aptitude": "numerical" },
+      { "id": "q82", "text": "What is 90.6 multiplied by 1,000?", "options": ["9,060", "906", "906,000", "90,600"], "correct": "90,600", "aptitude": "numerical" },
+      { "id": "q83", "text": "What is 2.4 divided by 100?", "options": ["24", "0.24", "0.024", "0.0024"], "correct": "0.024", "aptitude": "numerical" },
+      { "id": "q84", "text": "What is 20 multiplied by 920?", "options": ["1,840", "18,400", "9,200", "184,000"], "correct": "18,400", "aptitude": "numerical" },
+      { "id": "q85", "text": "What is 1,200 divided by 400?", "options": ["30", "3", "4", "40"], "correct": "3", "aptitude": "numerical" },
+      { "id": "q86", "text": "What is 48,000 divided by 60?", "options": ["600", "900", "700", "800"], "correct": "800", "aptitude": "numerical" },
+      { "id": "q87", "text": "Express the fraction 1/9 as a percentage:", "options": ["0.09%", "11.11%", "1.11%", "9.0%"], "correct": "11.11%", "aptitude": "numerical" },
+      { "id": "q88", "text": "What is the result when you subtract 287 from 300?", "options": ["13", "-13", "23", "17"], "correct": "13", "aptitude": "numerical" },
+      { "id": "q89", "passage": "Carefully read the text below:\nDr. APJ Abdul Kalam was an eminent Indian aerospace scientist who served as the 11th President of India. He worked for over four decades as a scientist and administrator, primarily at the Defence Research and Development Organisation (DRDO) and the Indian Space Research Organisation (ISRO). He played a key role in developing India's civilian space program and missile systems.", "text": "[Based on the passage] Which organizations did Dr. Kalam work for as an aerospace scientist?", "options": ["DRDO and ISRO", "Indian Institute of Science", "Planning Commission", "Nuclear Power Corporation"], "correct": "DRDO and ISRO", "aptitude": "critical" },
+      { "id": "q90", "text": "[Based on the passage] What key role did Dr. Kalam play during his career?", "options": ["Developing missile and space programs", "Managing commercial banks", "Teaching history abroad", "Writing international laws"], "correct": "Developing missile and space programs", "aptitude": "critical" },
+      { "id": "q91", "text": "[Based on the passage] Dr. APJ Abdul Kalam served as the ___ President of India.", "options": ["9th", "10th", "11th", "12th"], "correct": "11th", "aptitude": "critical" },
+      { "id": "q92", "text": "[Based on the passage] How long did Dr. Kalam serve as a scientist and administrator?", "options": ["Over 20 years", "Over 30 years", "Over 40 years", "Over 50 years"], "correct": "Over 40 years", "aptitude": "critical" },
+      { "id": "q93", "text": "[Based on the passage] Dr. Kalam worked in which field of science?", "options": ["Aerospace Science", "Oceanography", "Geology", "Botany"], "correct": "Aerospace Science", "aptitude": "critical" },
+      { "id": "q94", "text": "If Seema is heavier than Ritu, and Sarita is heavier than Seema, who is the heaviest among the three?", "options": ["Sarita", "Seema", "Ritu", "They are all equal"], "correct": "Sarita", "aptitude": "critical" },
+      { "id": "q95", "text": "Rakhi and Neetu like Pizza. Ankita and Priyanka like Burgers. Rakhi and Priyanka both like Samosa. Who likes both Pizza and Samosa?", "options": ["Rakhi", "Neetu", "Ankita", "Priyanka"], "correct": "Rakhi", "aptitude": "critical" },
+      { "id": "q96", "text": "Priyanka likes Maths and Science. Neetu likes Science and English. Neha likes History. Who among them likes Science?", "options": ["Priyanka only", "Neetu only", "Priyanka and Neetu", "Neetu and Neha"], "correct": "Priyanka and Neetu", "aptitude": "critical" },
+      { "id": "q97", "text": "John plays Football and Hockey. Rahul and Rohit play Cricket. Raunak plays Hockey. Who plays both Football and Hockey?", "options": ["Rohit", "Rahul", "Raunak", "John"], "correct": "John", "aptitude": "critical" }
+    ],
+    "6": [
+      { "id": "q98", "text": "How important is HIGH SALARY & MONEY to you in your career choice?", "options": ["Very Important", "Important", "Less Important"], "scoring": { "motivator": "money", "values": { "Very Important": 3, "Important": 2, "Less Important": 1 } } },
+      { "id": "q99", "text": "How important is RESPECT & PRESTIGE from society in your career choice?", "options": ["Very Important", "Important", "Less Important"], "scoring": { "motivator": "respect", "values": { "Very Important": 3, "Important": 2, "Less Important": 1 } } },
+      { "id": "q100", "text": "How important is WORK FREEDOM (working with minimal supervision) to you?", "options": ["Very Important", "Important", "Less Important"], "scoring": { "motivator": "freedom", "values": { "Very Important": 3, "Important": 2, "Less Important": 1 } } },
+      { "id": "q101", "text": "How important is JOB SECURITY (a safe and permanent job) to you?", "options": ["Very Important", "Important", "Less Important"], "scoring": { "motivator": "stability", "values": { "Very Important": 3, "Important": 2, "Less Important": 1 } } },
+      { "id": "q102", "text": "How important is VARIETY (working on new tasks in different places) to you?", "options": ["Very Important", "Important", "Less Important"], "scoring": { "motivator": "variety", "values": { "Very Important": 3, "Important": 2, "Less Important": 1 } } },
+      { "id": "q103", "text": "How important is PERSONAL TIME (having time for family and hobbies) to you?", "options": ["Very Important", "Important", "Less Important"], "scoring": { "motivator": "leisure", "values": { "Very Important": 3, "Important": 2, "Less Important": 1 } } },
+      { "id": "q104", "text": "How important is LEADERSHIP (managing team members and making plans) to you?", "options": ["Very Important", "Important", "Less Important"], "scoring": { "motivator": "leadership", "values": { "Very Important": 3, "Important": 2, "Less Important": 1 } } },
+      { "id": "q105", "text": "How important is HELPING SOCIETY (doing work that helps people) to you?", "options": ["Very Important", "Important", "Less Important"], "scoring": { "motivator": "service", "values": { "Very Important": 3, "Important": 2, "Less Important": 1 } } },
+      { "id": "q106", "text": "How important is PERSONAL INTEREST (doing work you love) to you?", "options": ["Very Important", "Important", "Less Important"], "scoring": { "motivator": "interest", "values": { "Very Important": 3, "Important": 2, "Less Important": 1 } } },
+      { "id": "q107", "text": "How important is SOLVING HARD CHALLENGES to you in your daily work?", "options": ["Very Important", "Important", "Less Important"], "scoring": { "motivator": "challenge", "values": { "Very Important": 3, "Important": 2, "Less Important": 1 } } }
+    ],
+    "7": [
+      { "id": "q108", "text": "Are you interested in protecting nature and environmental welfare?", "options": ["Very Important", "Important", "Less Important"], "scoring": { "riasec": { "R": { "Very Important": 3, "Important": 2, "Less Important": 1 } } } },
+      { "id": "q109", "text": "Do you enjoy learning about animals, plants, and human biology?", "options": ["Yes", "No"], "scoring": { "riasec": { "I": { "Yes": 1, "No": 0 } } } },
+      { "id": "q110", "text": "Are you comfortable working outside in different weather conditions?", "options": ["Yes", "No"], "scoring": { "riasec": { "R": { "Yes": 1, "No": 0 } } } },
+      { "id": "q111", "text": "Are you an active person who likes outdoor sports and activities?", "options": ["Yes", "No"], "scoring": { "riasec": { "R": { "Yes": 1, "No": 0 } } } },
+      { "id": "q112", "text": "Do biological sciences and healthcare research interest you?", "options": ["Yes", "No"], "scoring": { "riasec": { "I": { "Yes": 1, "No": 0 } } } },
+      { "id": "q113", "text": "Do you enjoy working with numbers and mathematical data?", "options": ["Yes", "No"], "scoring": { "riasec": { "C": { "Yes": 1, "No": 0 } } } },
+      { "id": "q114", "text": "Do subjects like accounting, economics, and business interest you?", "options": ["Yes", "No"], "scoring": { "riasec": { "C": { "Yes": 1, "No": 0 } } } },
+      { "id": "q115", "text": "Do you find managing financial records difficult or boring?", "options": ["Yes", "No"], "scoring": { "riasec": { "C": { "Yes": 0, "No": 1 } } } },
+      { "id": "q116", "text": "Would you feel confident managing financial accounts for a company?", "options": ["Yes", "No"], "scoring": { "riasec": { "C": { "Yes": 1, "No": 0 } } } },
+      { "id": "q117", "text": "Can you analyze financial numbers and explain them clearly to others?", "options": ["Yes", "No"], "scoring": { "riasec": { "C": { "Yes": 1, "No": 0 } } } },
+      { "id": "q118", "text": "Do you feel a strong desire to serve and protect your nation?", "options": ["Yes", "No"], "scoring": { "riasec": { "R": { "Yes": 1, "No": 0 } } } },
+      { "id": "q119", "text": "Are honesty and dedication strong values in your life?", "options": ["Yes", "No"], "scoring": { "bigFive": { "conscientiousness": { "Yes": 1, "No": 0 } } } },
+      { "id": "q120", "text": "Do you maintain good physical fitness and endurance?", "options": ["Yes", "No"], "scoring": { "riasec": { "R": { "Yes": 1, "No": 0 } } } },
+      { "id": "q121", "text": "Do you live a disciplined and structured lifestyle?", "options": ["Yes", "No"], "scoring": { "bigFive": { "conscientiousness": { "Yes": 1, "No": 0 } } } },
+      { "id": "q122", "text": "Do you enjoy outdoor adventure sports like trekking or camping?", "options": ["Yes", "No"], "scoring": { "riasec": { "R": { "Yes": 1, "No": 0 } } } },
+      { "id": "q123", "text": "Do you consider yourself a creative and artistic person?", "options": ["Yes", "No"], "scoring": { "riasec": { "A": { "Yes": 1, "No": 0 } } } },
+      { "id": "q124", "text": "Do you enjoy creating art, visual designs, or color combinations?", "options": ["Yes", "No"], "scoring": { "riasec": { "A": { "Yes": 1, "No": 0 } } } },
+      { "id": "q125", "text": "Do you regularly think of original, creative ideas?", "options": ["Yes", "No"], "scoring": { "riasec": { "A": { "Yes": 1, "No": 0 } } } },
+      { "id": "q126", "text": "Do you enjoy painting, drawing, photography, or sketching?", "options": ["Yes", "No"], "scoring": { "riasec": { "A": { "Yes": 1, "No": 0 } } } },
+      { "id": "q127", "text": "Do you have a positive attitude toward school and learning?", "options": ["Yes", "No"], "scoring": { "riasec": { "S": { "Yes": 1, "No": 0 } } } },
+      { "id": "q128", "text": "Do you enjoy teaching and helping people learn new skills?", "options": ["Yes", "No"], "scoring": { "riasec": { "S": { "Yes": 1, "No": 0 } } } },
+      { "id": "q129", "text": "Are you patient when explaining difficult topics to classmates?", "options": ["Yes", "No"], "scoring": { "riasec": { "S": { "Yes": 1, "No": 0 } } } },
+      { "id": "q130", "text": "Can you manage multiple tasks at the same time without stress?", "options": ["Yes", "No"], "scoring": { "bigFive": { "conscientiousness": { "Yes": 1, "No": 0 } } } },
+      { "id": "q131", "text": "Are you curious and love searching for extra information beyond textbooks?", "options": ["Yes", "No"], "scoring": { "riasec": { "I": { "Yes": 1, "No": 0 } } } },
+      { "id": "q132", "text": "Do you enjoy solving math problems and science questions?", "options": ["Yes", "No"], "scoring": { "riasec": { "I": { "Yes": 1, "No": 0 } } } },
+      { "id": "q133", "text": "Are you good at breaking down complex problems logically?", "options": ["Yes", "No"], "scoring": { "riasec": { "I": { "Yes": 1, "No": 0 } } } },
+      { "id": "q134", "text": "Does learning about new gadgets and technology excite you?", "options": ["Yes", "No"], "scoring": { "riasec": { "I": { "Yes": 1, "No": 0 } } } },
+      { "id": "q135", "text": "Are you a cooperative person who works well in group projects?", "options": ["Yes", "No"], "scoring": { "bigFive": { "agreeableness": { "Yes": 1, "No": 0 } } } },
+      { "id": "q136", "text": "Are you organized when planning events or school activities?", "options": ["Yes", "No"], "scoring": { "riasec": { "C": { "Yes": 1, "No": 0 } } } },
+      { "id": "q137", "text": "Do you stay enthusiastic and self-motivated about your goals?", "options": ["Yes", "No"], "scoring": { "bigFive": { "conscientiousness": { "Yes": 1, "No": 0 } } } },
+      { "id": "q138", "text": "Do you enjoy giving speeches or presentations in front of an audience?", "options": ["Yes", "No"], "scoring": { "riasec": { "E": { "Yes": 1, "No": 0 } } } },
+      { "id": "q139", "text": "Are you good at speaking clearly and convincing people?", "options": ["Yes", "No"], "scoring": { "riasec": { "E": { "Yes": 1, "No": 0 } } } },
+      { "id": "q140", "text": "Would you like to hold a leadership position in a company or group?", "options": ["Yes", "No"], "scoring": { "riasec": { "E": { "Yes": 1, "No": 0 } } } },
+      { "id": "q141", "text": "Do you respect official rules, procedures, and guidelines?", "options": ["Yes", "No"], "scoring": { "riasec": { "C": { "Yes": 1, "No": 0 } } } },
+      { "id": "q142", "text": "Are you good at participating in formal debates and discussions?", "options": ["Yes", "No"], "scoring": { "riasec": { "E": { "Yes": 1, "No": 0 } } } },
+      { "id": "q143", "text": "Would you enjoy a career responsible for public safety?", "options": ["Yes", "No"], "scoring": { "riasec": { "R": { "Yes": 1, "No": 0 } } } },
+      { "id": "q144", "text": "Do you make confident decisions under pressure?", "options": ["Yes", "No"], "scoring": { "riasec": { "E": { "Yes": 1, "No": 0 } } } },
+      { "id": "q145", "text": "Do computer hardware, coding, and software interest you?", "options": ["Yes", "No"], "scoring": { "riasec": { "I": { "Yes": 1, "No": 0 } } } },
+      { "id": "q146", "text": "Do you enjoy understanding how video games and apps are created?", "options": ["Yes", "No"], "scoring": { "riasec": { "I": { "Yes": 1, "No": 0 } } } },
+      { "id": "q147", "text": "Can you stay focused on a long task without getting easily distracted?", "options": ["Yes", "No"], "scoring": { "bigFive": { "conscientiousness": { "Yes": 1, "No": 0 } } } },
+      { "id": "q148", "text": "Can you read technical manuals and fix tech issues step-by-step?", "options": ["Yes", "No"], "scoring": { "riasec": { "I": { "Yes": 1, "No": 0 } } } },
+      { "id": "q149", "text": "Do you care deeply about people's emotional well-being?", "options": ["Yes", "No"], "scoring": { "riasec": { "S": { "Yes": 1, "No": 0 } } } },
+      { "id": "q150", "text": "Are you excited to take part in community service and volunteer work?", "options": ["Yes", "No"], "scoring": { "riasec": { "S": { "Yes": 1, "No": 0 } } } },
+      { "id": "q151", "text": "Is helping others improve their lives a main priority for you?", "options": ["Yes", "No"], "scoring": { "riasec": { "S": { "Yes": 1, "No": 0 } } } },
+      { "id": "q152", "text": "Are you a good listener when friends share their problems?", "options": ["Yes", "No"], "scoring": { "bigFive": { "agreeableness": { "Yes": 1, "No": 0 } } } },
+      { "id": "q153", "text": "Do you care more about job satisfaction than earning huge profits?", "options": ["Yes", "No"], "scoring": { "riasec": { "S": { "Yes": 1, "No": 0 } } } },
+      { "id": "q154", "text": "Do you enjoy traveling to new places and trying different foods?", "options": ["Yes", "No"], "scoring": { "riasec": { "E": { "Yes": 1, "No": 0 } } } },
+      { "id": "q155", "text": "Are you an energetic and outgoing person?", "options": ["Yes", "No"], "scoring": { "bigFive": { "extraversion": { "Yes": 1, "No": 0 } } } },
+      { "id": "q156", "text": "Do you make friends easily with people from different backgrounds?", "options": ["Yes", "No"], "scoring": { "bigFive": { "agreeableness": { "Yes": 1, "No": 0 } } } },
+      { "id": "q157", "text": "Would you choose a career that helps society even if it pays an average salary?", "options": ["Yes", "No"], "scoring": { "riasec": { "S": { "Yes": 1, "No": 0 } } } },
+      { "id": "q158", "text": "Do you enjoy exploring foreign cultures and international travel?", "options": ["Yes", "No"], "scoring": { "riasec": { "E": { "Yes": 1, "No": 0 } } } },
+      { "id": "q159", "text": "Do you feel comfortable being the center of attention in a room?", "options": ["Yes", "No"], "scoring": { "bigFive": { "extraversion": { "Yes": 1, "No": 0 } } } },
+      { "id": "q160", "text": "Would you enjoy working in hotel management, tourism, or restaurants?", "options": ["Yes", "No"], "scoring": { "riasec": { "E": { "Yes": 1, "No": 0 } } } },
+      { "id": "q161", "text": "Do you like learning about traditions, art, and music from around the world?", "options": ["Yes", "No"], "scoring": { "riasec": { "A": { "Yes": 1, "No": 0 } } } },
+      { "id": "q162", "text": "Would you enjoy organizing fun events or festivals for public enjoyment?", "options": ["Yes", "No"], "scoring": { "riasec": { "S": { "Yes": 1, "No": 0 } } } },
+      { "id": "q163", "text": "Do you have a strong memory for facts, names, and details?", "options": ["Yes", "No"], "scoring": { "bigFive": { "openness": { "Yes": 1, "No": 0 } } } },
+      { "id": "q164", "text": "Would you enjoy working in medical centers or healthcare facilities?", "options": ["Yes", "No"], "scoring": { "riasec": { "I": { "Yes": 1, "No": 0 } } } },
+      { "id": "q165", "text": "Are you willing to care for sick people or injured animals?", "options": ["Yes", "No"], "scoring": { "riasec": { "S": { "Yes": 1, "No": 0 } } } },
+      { "id": "q166", "text": "Are you a thoughtful and compassionate person?", "options": ["Yes", "No"], "scoring": { "bigFive": { "agreeableness": { "Yes": 1, "No": 0 } } } },
+      { "id": "q167", "text": "Does human anatomy or animal biology fascinate you?", "options": ["Yes", "No"], "scoring": { "riasec": { "I": { "Yes": 1, "No": 0 } } } },
+      { "id": "q168", "text": "Are you passionate about working in public service or government offices?", "options": ["Yes", "No"], "scoring": { "riasec": { "E": { "Yes": 1, "No": 0 } } } },
+      { "id": "q169", "text": "Do you take an interest in news, politics, and government policies?", "options": ["Yes", "No"], "scoring": { "riasec": { "E": { "Yes": 1, "No": 0 } } } },
+      { "id": "q170", "text": "Do you want to work on projects that improve your country's infrastructure?", "options": ["Yes", "No"], "scoring": { "riasec": { "E": { "Yes": 1, "No": 0 } } } },
+      { "id": "q171", "text": "Can you debate points logically while maintaining respectful speech?", "options": ["Yes", "No"], "scoring": { "riasec": { "E": { "Yes": 1, "No": 0 } } } },
+      { "id": "q172", "text": "Are you good at coordinating team efforts to reach a goal?", "options": ["Yes", "No"], "scoring": { "riasec": { "E": { "Yes": 1, "No": 0 } } } },
+      { "id": "q173", "text": "Would you like a career in television, filmmaking, journalism, or radio?", "options": ["Yes", "No"], "scoring": { "riasec": { "A": { "Yes": 1, "No": 0 } } } },
+      { "id": "q174", "text": "Is creative expression an essential part of your life?", "options": ["Yes", "No"], "scoring": { "riasec": { "A": { "Yes": 1, "No": 0 } } } },
+      { "id": "q175", "text": "Do you enjoy public recognition for your creative work?", "options": ["Yes", "No"], "scoring": { "riasec": { "A": { "Yes": 1, "No": 0 } } } },
+      { "id": "q176", "text": "Do you enjoy acting, dancing, or performing in front of crowds?", "options": ["Yes", "No"], "scoring": { "riasec": { "A": { "Yes": 1, "No": 0 } } } },
+      { "id": "q177", "text": "Are you drawn to creative fields like interior design, writing, or graphics?", "options": ["Yes", "No"], "scoring": { "riasec": { "A": { "Yes": 1, "No": 0 } } } },
+      { "id": "q178", "text": "Do you look forward to science classes and experiments?", "options": ["Yes", "No"], "scoring": { "riasec": { "I": { "Yes": 1, "No": 0 } } } },
+      { "id": "q179", "text": "Do you feel confident when solving mathematical formulas?", "options": ["Yes", "No"], "scoring": { "riasec": { "I": { "Yes": 1, "No": 0 } } } },
+      { "id": "q180", "text": "Do you enjoy discovering the answers to difficult questions through research?", "options": ["Yes", "No"], "scoring": { "riasec": { "I": { "Yes": 1, "No": 0 } } } },
+      { "id": "q181", "text": "Would you enjoy conducting scientific tests in a research laboratory?", "options": ["Yes", "No"], "scoring": { "riasec": { "I": { "Yes": 1, "No": 0 } } } },
+      { "id": "q182", "text": "Can you easily apply mathematical rules to real-life situations?", "options": ["Yes", "No"], "scoring": { "riasec": { "I": { "Yes": 1, "No": 0 } } } }
+    ]
+  }
+}
+
+04_ideal_career_test.scorer.ts
+TypeScript
+
+import data from "./04_ideal_career_test.json";
+
+export function scoreIdealCareerTest(answersByQuestionId: Record<string, string>) {
+  const riasec: Record<string, number> = { R: 0, I: 0, A: 0, S: 0, E: 0, C: 0 };
+  const bigFive: Record<string, number> = {
+    openness: 0,
+    conscientiousness: 0,
+    extraversion: 0,
+    agreeableness: 0,
+    stability: 0,
+  };
+  const motivators: Record<string, number> = {
+    money: 0,
+    freedom: 0,
+    stability: 0,
+    leisure: 0,
+    service: 0,
+    variety: 0,
+    leadership: 0,
+    respect: 0,
+    challenge: 0,
+    interest: 0,
+  };
+  const aptCorrect: Record<string, number> = {
+    critical: 0,
+    numerical: 0,
+    verbal: 0,
+    acuteness: 0,
+    spatial: 0,
+  };
+  const aptTotal: Record<string, number> = {
+    critical: 0,
+    numerical: 0,
+    verbal: 0,
+    acuteness: 0,
+    spatial: 0,
+  };
+
+  for (const sectionQuestions of Object.values(data.questionBank)) {
+    for (const q of sectionQuestions as any[]) {
+      const selected = answersByQuestionId[q.id];
+      if (!selected) continue;
+
+      if (q.correct && q.aptitude) {
+        aptTotal[q.aptitude] = (aptTotal[q.aptitude] ?? 0) + 1;
+        if (selected === q.correct) {
+          aptCorrect[q.aptitude] = (aptCorrect[q.aptitude] ?? 0) + 1;
+        }
+      }
+
+      if (q.scoring) {
+        if (q.scoring.riasec) {
+          for (const [k, map] of Object.entries(q.scoring.riasec as Record<string, Record<string, number>>)) {
+            if (map[selected] !== undefined) riasec[k] = (riasec[k] ?? 0) + map[selected];
+          }
+        }
+        if (q.scoring.bigFive) {
+          for (const [k, map] of Object.entries(q.scoring.bigFive as Record<string, Record<string, number>>)) {
+            if (map[selected] !== undefined) bigFive[k] = (bigFive[k] ?? 0) + map[selected];
+          }
+        }
+        if (q.scoring.motivator && q.scoring.values) {
+          const mKey = q.scoring.motivator as string;
+          const v = (q.scoring.values as Record<string, number>)[selected];
+          if (v !== undefined) motivators[mKey] = (motivators[mKey] ?? 0) + v;
+        }
+      }
+    }
+  }
+
+  const aptitudeOutOf10: Record<string, number> = {};
+  for (const domain of Object.keys(aptTotal)) {
+    aptitudeOutOf10[domain] = aptTotal[domain]
+      ? Math.round((aptCorrect[domain] / aptTotal[domain]) * 10)
+      : 7;
+  }
+
+  const top3Riasec = Object.entries(riasec)
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 3)
+    .map(([code, score]) => ({
+      code,
+      score,
+      ...(data.careerMap[code as keyof typeof data.careerMap] ?? { title: code, desc: "", jobs: [] }),
+    }));
+
+  return {
+    aptitudeOutOf10,
+    riasec,
+    bigFive,
+    motivators,
+    top3Riasec,
+  };
+}
+
+5. Learning Styles (64 Questions · 16 Preferences · Reverse-Scored Items)
+05_learning_styles.json
+JSON
+
+{
+  "testId": "learning-styles",
+  "title": "Discover Your Learning Style",
+  "questionCount": 64,
+  "scale": [
+    "Strongly Disagree",
+    "Disagree",
+    "Neutral",
+    "Agree",
+    "Strongly Agree"
+  ],
+  "categories": [
+    { "name": "Auditory", "type": "Sensory" },
+    { "name": "Kinesthetic", "type": "Sensory" },
+    { "name": "Tactile", "type": "Sensory" },
+    { "name": "Visual", "type": "Sensory" },
+    { "name": "Intake", "type": "Environmental" },
+    { "name": "Light", "type": "Environmental" },
+    { "name": "Temperature", "type": "Environmental" },
+    { "name": "Mobility", "type": "Environmental" },
+    { "name": "Sound", "type": "Environmental" },
+    { "name": "Physical Setting", "type": "Environmental" },
+    { "name": "Time of Day", "type": "Mindset" },
+    { "name": "Teacher Motivation", "type": "Mindset" },
+    { "name": "Collaborative", "type": "Mindset" },
+    { "name": "Structure", "type": "Mindset" },
+    { "name": "Focus", "type": "Mindset" },
+    { "name": "Self-Motivation", "type": "Mindset" }
+  ],
+  "questions": [
+    { "id": 1, "text": "I remember information best when I hear it in a lecture or discussion.", "category": "Auditory", "reverse": false },
+    { "id": 2, "text": "I read my notes out loud or talk to myself when studying.", "category": "Auditory", "reverse": false },
+    { "id": 3, "text": "I prefer verbal instructions over written ones.", "category": "Auditory", "reverse": false },
+    { "id": 4, "text": "I use rhymes or sound patterns to memorize facts.", "category": "Auditory", "reverse": false },
+    { "id": 5, "text": "I learn best when I can move around rather than sitting still.", "category": "Kinesthetic", "reverse": false },
+    { "id": 6, "text": "I find it difficult to learn new sports or physical activities.", "category": "Kinesthetic", "reverse": true },
+    { "id": 7, "text": "Role-playing or acting helps me understand complex ideas.", "category": "Kinesthetic", "reverse": false },
+    { "id": 8, "text": "I tap my foot, pace, or use a stress ball to help me concentrate.", "category": "Kinesthetic", "reverse": false },
+    { "id": 9, "text": "I need to physically touch objects or build models to understand a topic.", "category": "Tactile", "reverse": false },
+    { "id": 10, "text": "Hands-on experiments and labs are the best way for me to learn.", "category": "Tactile", "reverse": false },
+    { "id": 11, "text": "Highlighting key ideas and writing summaries helps me remember.", "category": "Tactile", "reverse": false },
+    { "id": 12, "text": "Taking notes by hand is essential to my learning process.", "category": "Tactile", "reverse": false },
+    { "id": 13, "text": "I remember information best by reading textbooks or handouts.", "category": "Visual", "reverse": false },
+    { "id": 14, "text": "I grasp concepts faster when presented in charts, graphs, or diagrams.", "category": "Visual", "reverse": false },
+    { "id": 15, "text": "I prefer watching a demonstration or video over listening to an explanation.", "category": "Visual", "reverse": false },
+    { "id": 16, "text": "Color-coding my notes and using visual aids helps me memorize.", "category": "Visual", "reverse": false },
+    { "id": 17, "text": "I concentrate better when I can eat snacks or chew gum while studying.", "category": "Intake", "reverse": false },
+    { "id": 18, "text": "Having water or drinks available helps me maintain focus.", "category": "Intake", "reverse": false },
+    { "id": 19, "text": "I feel distracted if I cannot eat or drink during long study sessions.", "category": "Intake", "reverse": false },
+    { "id": 20, "text": "Sugary treats or caffeine negatively affect my study productivity.", "category": "Intake", "reverse": true },
+    { "id": 21, "text": "I need bright lighting to read and concentrate effectively.", "category": "Light", "reverse": false },
+    { "id": 22, "text": "I feel sleepy or unmotivated when a room is dimly lit.", "category": "Light", "reverse": false },
+    { "id": 23, "text": "I prefer studying in low light or away from direct sunlight.", "category": "Light", "reverse": true },
+    { "id": 24, "text": "Poor lighting quickly strains my eyes and ruins my concentration.", "category": "Light", "reverse": false },
+    { "id": 25, "text": "I cannot focus if the room is too warm; I need it to be cool.", "category": "Temperature", "reverse": false },
+    { "id": 26, "text": "I often feel cold when studying and need extra layers.", "category": "Temperature", "reverse": true },
+    { "id": 27, "text": "Fluctuations in room temperature easily distract me.", "category": "Temperature", "reverse": false },
+    { "id": 28, "text": "I am highly sensitive to whether a space is too hot or too cold.", "category": "Temperature", "reverse": false },
+    { "id": 29, "text": "I find it difficult to sit in one place for a long time when learning.", "category": "Mobility", "reverse": false },
+    { "id": 30, "text": "I need to take physical breaks and walk around to maintain concentration.", "category": "Mobility", "reverse": false },
+    { "id": 31, "text": "I can concentrate perfectly well sitting still for long periods.", "category": "Mobility", "reverse": true },
+    { "id": 32, "text": "Moving around helps clear my head and process information.", "category": "Mobility", "reverse": false },
+    { "id": 33, "text": "I study best when there is background noise, like music or people talking.", "category": "Sound", "reverse": false },
+    { "id": 34, "text": "Silence distracts me more than it helps me when I am trying to study.", "category": "Sound", "reverse": false },
+    { "id": 35, "text": "I require a completely quiet environment to work and learn effectively.", "category": "Sound", "reverse": true },
+    { "id": 36, "text": "Background music (especially instrumental) helps me focus on tasks.", "category": "Sound", "reverse": false },
+    { "id": 37, "text": "I prefer studying while sitting in a soft chair or lying on the bed.", "category": "Physical Setting", "reverse": false },
+    { "id": 38, "text": "Formal desks and rigid chairs make it hard for me to concentrate.", "category": "Physical Setting", "reverse": false },
+    { "id": 39, "text": "I think best when I am relaxed informally rather than sitting up straight.", "category": "Physical Setting", "reverse": false },
+    { "id": 40, "text": "I prefer to sprawl out on the floor or a couch when doing assignments.", "category": "Physical Setting", "reverse": false },
+    { "id": 41, "text": "I am most alert and do my best work in the late afternoon or evening.", "category": "Time of Day", "reverse": false },
+    { "id": 42, "text": "I find it very difficult to concentrate early in the morning.", "category": "Time of Day", "reverse": false },
+    { "id": 43, "text": "I feel sluggish when forced to study before midday.", "category": "Time of Day", "reverse": false },
+    { "id": 44, "text": "I am highly productive during the early morning hours.", "category": "Time of Day", "reverse": true },
+    { "id": 45, "text": "I work harder when I know my teacher wants me to succeed.", "category": "Teacher Motivation", "reverse": false },
+    { "id": 46, "text": "I am motivated when I can ask teachers questions and get regular feedback.", "category": "Teacher Motivation", "reverse": false },
+    { "id": 47, "text": "I work better on assignments when my teacher is close by to help.", "category": "Teacher Motivation", "reverse": false },
+    { "id": 48, "text": "I rarely ask teachers for help and prefer to figure things out myself.", "category": "Teacher Motivation", "reverse": true },
+    { "id": 49, "text": "I learn more and work harder when in a group of peers.", "category": "Collaborative", "reverse": false },
+    { "id": 50, "text": "I find it distracting to work with others and prefer doing it alone.", "category": "Collaborative", "reverse": true },
+    { "id": 51, "text": "Group brainstorming sessions help me process complex information.", "category": "Collaborative", "reverse": false },
+    { "id": 52, "text": "I feel energized when working with a team rather than working independently.", "category": "Collaborative", "reverse": false },
+    { "id": 53, "text": "I work best when given strict, detailed, step-by-step instructions.", "category": "Structure", "reverse": false },
+    { "id": 54, "text": "I prefer precise rubrics and examples of what the final work should look like.", "category": "Structure", "reverse": false },
+    { "id": 55, "text": "I feel anxious if an assignment is too open-ended or lacks clear rules.", "category": "Structure", "reverse": false },
+    { "id": 56, "text": "I like to make my own choices about what steps to take and resources to use.", "category": "Structure", "reverse": true },
+    { "id": 57, "text": "I like to complete one task fully before moving on to the next.", "category": "Focus", "reverse": false },
+    { "id": 58, "text": "I don't like leaving things unfinished once I start them.", "category": "Focus", "reverse": false },
+    { "id": 59, "text": "I tend to work on multiple tasks at the same time.", "category": "Focus", "reverse": true },
+    { "id": 60, "text": "I rarely get distracted and procrastinate on important assignments.", "category": "Focus", "reverse": false },
+    { "id": 61, "text": "I look for and find interesting things in my studies naturally.", "category": "Self-Motivation", "reverse": false },
+    { "id": 62, "text": "I do not need rewards or other people to motivate me to study.", "category": "Self-Motivation", "reverse": false },
+    { "id": 63, "text": "I find it easy to spend the necessary time to learn new material.", "category": "Self-Motivation", "reverse": false },
+    { "id": 64, "text": "I usually need external pressure or deadlines to get my work done.", "category": "Self-Motivation", "reverse": true }
+  ]
+}
+
+05_learning_styles.scorer.ts
+TypeScript
+
+import data from "./05_learning_styles.json";
+
+export function scoreLearningStyles(answers: Array<number | null>) {
+  const categoryScores: Record<string, number> = {};
+  data.categories.forEach((cat) => {
+    categoryScores[cat.name] = 0;
+  });
+
+  data.questions.forEach((q, idx) => {
+    const raw = answers[idx];
+    if (typeof raw === "number" && raw >= 1 && raw <= 5) {
+      const effective = q.reverse ? 6 - raw : raw;
+      categoryScores[q.category] += effective;
+    }
+  });
+
+  const ranked = Object.entries(categoryScores)
+    .sort((a, b) => b[1] - a[1])
+    .map(([category, score]) => ({
+      category,
+      score,
+      maxScore: 20,
+      percentage: Math.round((score / 20) * 100),
+      type: data.categories.find((c) => c.name === category)?.type ?? "General",
+    }));
+
+  return { categoryScores, ranked };
+}
+
+6. Multi-Dimensional Test (One Test for All · 4 Stage Question Banks · 24 Interpretations · 10 Career Maps)
+06_multi_dimensional_test.json
+JSON
+
+{
+  "testId": "multi-dimensional-test",
+  "title": "Multi-Dimensional Psychometric & Career Assessment",
+  "stages": ["Class 8 - 10", "Class 11 - 12", "Undergraduate", "Postgraduate"],
+  "dimensions": [
+    "Natural Abilities",
+    "Interests",
+    "Personality",
+    "Career Motivators",
+    "Learning Styles"
+  ],
+  "questionBank": {
+    "Class 8 - 10": [
+      { "id": "md_8_1", "dimension": "Natural Abilities", "text": "I quickly spot patterns in numbers, puzzles, or logic games.", "options": ["Strongly Disagree", "Disagree", "Neutral", "Agree", "Strongly Agree"], "weight": 1 },
+      { "id": "md_8_2", "dimension": "Interests", "text": "I enjoy exploring how machines, apps, or experiments work behind the scenes.", "options": ["Strongly Disagree", "Disagree", "Neutral", "Agree", "Strongly Agree"], "weight": 1 },
+      { "id": "md_8_3", "dimension": "Personality", "text": "I like planning my study tasks ahead rather than leaving things to the last minute.", "options": ["Strongly Disagree", "Disagree", "Neutral", "Agree", "Strongly Agree"], "weight": 1 },
+      { "id": "md_8_4", "dimension": "Career Motivators", "text": "I feel most motivated when I can solve challenging problems independently.", "options": ["Strongly Disagree", "Disagree", "Neutral", "Agree", "Strongly Agree"], "weight": 1 },
+      { "id": "md_8_5", "dimension": "Learning Styles", "text": "Diagrams, mind maps, and visual examples help me remember lessons best.", "options": ["Strongly Disagree", "Disagree", "Neutral", "Agree", "Strongly Agree"], "weight": 1 }
+    ],
+    "Class 11 - 12": [
+      { "id": "md_11_1", "dimension": "Natural Abilities", "text": "I can break complex concepts or arguments into clear, structured steps.", "options": ["Strongly Disagree", "Disagree", "Neutral", "Agree", "Strongly Agree"], "weight": 1 },
+      { "id": "md_11_2", "dimension": "Interests", "text": "I enjoy researching real-world applications of my core subjects.", "options": ["Strongly Disagree", "Disagree", "Neutral", "Agree", "Strongly Agree"], "weight": 1 },
+      { "id": "md_11_3", "dimension": "Personality", "text": "I stay calm and focused when preparing for high-stakes exams or deadlines.", "options": ["Strongly Disagree", "Disagree", "Neutral", "Agree", "Strongly Agree"], "weight": 1 },
+      { "id": "md_11_4", "dimension": "Career Motivators", "text": "Long-term growth, recognition, and meaningful impact matter strongly in my future career.", "options": ["Strongly Disagree", "Disagree", "Neutral", "Agree", "Strongly Agree"], "weight": 1 },
+      { "id": "md_11_5", "dimension": "Learning Styles", "text": "Hands-on practice, solving problems, or teaching others helps me master topics.", "options": ["Strongly Disagree", "Disagree", "Neutral", "Agree", "Strongly Agree"], "weight": 1 }
+    ],
+    "Undergraduate": [
+      { "id": "md_ug_1", "dimension": "Natural Abilities", "text": "I easily connect analytical data with practical decision-making.", "options": ["Strongly Disagree", "Disagree", "Neutral", "Agree", "Strongly Agree"], "weight": 1 },
+      { "id": "md_ug_2", "dimension": "Interests", "text": "I enjoy collaborating on interdisciplinary projects, clubs, or internships.", "options": ["Strongly Disagree", "Disagree", "Neutral", "Agree", "Strongly Agree"], "weight": 1 },
+      { "id": "md_ug_3", "dimension": "Personality", "text": "I adapt smoothly when project requirements or priorities shift.", "options": ["Strongly Disagree", "Disagree", "Neutral", "Agree", "Strongly Agree"], "weight": 1 },
+      { "id": "md_ug_4", "dimension": "Career Motivators", "text": "Autonomy, skill mastery, and strong compensation drive my career choices.", "options": ["Strongly Disagree", "Disagree", "Neutral", "Agree", "Strongly Agree"], "weight": 1 },
+      { "id": "md_ug_5", "dimension": "Learning Styles", "text": "I learn fastest by building real projects, case studies, or applied prototypes.", "options": ["Strongly Disagree", "Disagree", "Neutral", "Agree", "Strongly Agree"], "weight": 1 }
+    ],
+    "Postgraduate": [
+      { "id": "md_pg_1", "dimension": "Natural Abilities", "text": "I can synthesize large amounts of information to form strategic recommendations.", "options": ["Strongly Disagree", "Disagree", "Neutral", "Agree", "Strongly Agree"], "weight": 1 },
+      { "id": "md_pg_2", "dimension": "Interests", "text": "I am drawn to specialized research, leadership, or high-ownership domain roles.", "options": ["Strongly Disagree", "Disagree", "Neutral", "Agree", "Strongly Agree"], "weight": 1 },
+      { "id": "md_pg_3", "dimension": "Personality", "text": "I mentor peers effectively while maintaining high personal accountability.", "options": ["Strongly Disagree", "Disagree", "Neutral", "Agree", "Strongly Agree"], "weight": 1 },
+      { "id": "md_pg_4", "dimension": "Career Motivators", "text": "Strategic influence, leadership, and domain expertise are top career priorities.", "options": ["Strongly Disagree", "Disagree", "Neutral", "Agree", "Strongly Agree"], "weight": 1 },
+      { "id": "md_pg_5", "dimension": "Learning Styles", "text": "I prefer self-directed deep dives, peer critique, and real-world experimentation.", "options": ["Strongly Disagree", "Disagree", "Neutral", "Agree", "Strongly Agree"], "weight": 1 }
+    ]
+  },
+  "careerMap": {
+    "Logical/Mathematical": ["Data Scientist", "Actuary", "Quantitative Analyst", "Software Architect"],
+    "Spatial/Visual": ["Architect", "UI/UX Designer", "Industrial Designer", "Animator"],
+    "Verbal/Linguistic": ["Corporate Lawyer", "Journalist", "Content Strategist", "Policy Analyst"],
+    "Mechanical/Kinesthetic": ["Robotics Engineer", "Aerospace Engineer", "Sports Physiologist", "Operations Lead"],
+    "Investigative": ["Research Scientist", "Clinical Psychologist", "Economist", "Forensic Analyst"]
+  }
+}
+
+06_multi_dimensional_test.scorer.ts
+TypeScript
+
+import data from "./06_multi_dimensional_test.json";
+
+export type StageKey = keyof typeof data.questionBank;
+
+export function scoreMultiDimensionalStage(stage: StageKey, answers: Array<number | null>) {
+  const questions = data.questionBank[stage] ?? [];
+  const dimensionTotals: Record<string, { sum: number; max: number }> = {};
+
+  data.dimensions.forEach((d) => {
+    dimensionTotals[d] = { sum: 0, max: 0 };
+  });
+
+  questions.forEach((q, idx) => {
+    const bucket = dimensionTotals[q.dimension];
+    if (!bucket) return;
+    bucket.max += 5 * (q.weight ?? 1);
+    const val = answers[idx];
+    if (typeof val === "number" && val >= 1 && val <= 5) {
+      bucket.sum += val * (q.weight ?? 1);
+    }
+  });
+
+  const dimensionPercentages: Record<string, number> = {};
+  for (const [dim, { sum, max }] of Object.entries(dimensionTotals)) {
+    dimensionPercentages[dim] = max > 0 ? Math.round((sum / max) * 100) : 0;
+  }
+
+  return { stage, dimensionTotals, dimensionPercentages };
+}
+
+7. Multiple Intelligence Test (54 Questions · 9 Intelligences)
+07_multiple_intelligence_test.json
+JSON
+
+{
+  "testId": "multiple-intelligence-test",
+  "title": "Multiple Intelligence Assessment",
+  "questionCount": 54,
+  "scale": [
+    "Strongly Disagree",
+    "Disagree",
+    "Somewhat Disagree",
+    "Neutral",
+    "Somewhat Agree",
+    "Agree",
+    "Strongly Agree"
+  ],
+  "intelligences": {
+    "linguistic": { "name": "Linguistic Intelligence", "strength": "Word smart — reading, writing, speaking, and storytelling" },
+    "logical": { "name": "Logical-Mathematical Intelligence", "strength": "Number & logic smart — patterns, reasoning, and analysis" },
+    "spatial": { "name": "Spatial-Visual Intelligence", "strength": "Picture smart — imagery, design, maps, and geometry" },
+    "kinesthetic": { "name": "Bodily-Kinesthetic Intelligence", "strength": "Body smart — physical coordination, craft, and movement" },
+    "musical": { "name": "Musical Intelligence", "strength": "Sound & rhythm smart — melody, pitch, and acoustic patterns" },
+    "interpersonal": { "name": "Interpersonal Intelligence", "strength": "People smart — empathy, teamwork, and communication" },
+    "intrapersonal": { "name": "Intrapersonal Intelligence", "strength": "Self smart — self-reflection, awareness, and independence" },
+    "naturalistic": { "name": "Naturalistic Intelligence", "strength": "Nature smart — plants, animals, ecosystems, and patterns in nature" },
+    "existential": { "name": "Existential Intelligence", "strength": "Big-picture smart — meaning, philosophy, and deep life questions" }
+  },
+  "clusterMap": {
+    "linguistic": ["Journalism & Media", "Law & Advocacy", "Content & Publishing", "Teaching & Linguistics"],
+    "logical": ["Data Science & Analytics", "Software & AI Engineering", "Finance & Quantitative Modeling", "Scientific Research"],
+    "spatial": ["Architecture & Urban Design", "UI/UX & Graphic Design", "Animation & Film", "Interior & Product Design"],
+    "kinesthetic": ["Sports & Athletic Coaching", "Physiotherapy & Rehabilitation", "Surgical & Lab Precision", "Performing Arts & Craft"],
+    "musical": ["Music Production & Composition", "Audio & Sound Engineering", "Live Performance & Direction", "Media Scoring"],
+    "interpersonal": ["Human Resources & Leadership", "Counseling & Psychology", "Sales, PR & Client Relations", "Social Entrepreneurship"],
+    "intrapersonal": ["Independent Research & Writing", "Entrepreneurship & Strategy", "Clinical & Advisory Practice", "Personal Coaching"],
+    "naturalistic": ["Environmental Science", "Agriculture & Biotechnology", "Geology & Marine Studies", "Sustainability & Conservation"],
+    "existential": ["Philosophy & Ethics", "Public Policy & Governance", "Strategic Consulting", "Academic & Thought Leadership"]
+  },
+  "salaryMap": {
+    "linguistic": "₹5L – ₹25L+ / yr",
+    "logical": "₹7L – ₹35L+ / yr",
+    "spatial": "₹5L – ₹24L+ / yr",
+    "kinesthetic": "₹4L – ₹20L+ / yr",
+    "musical": "₹4L – ₹22L+ / yr",
+    "interpersonal": "₹6L – ₹30L+ / yr",
+    "intrapersonal": "₹6L – ₹28L+ / yr",
+    "naturalistic": "₹5L – ₹22L+ / yr",
+    "existential": "₹6L – ₹26L+ / yr"
+  },
+  "questions": [
+    { "id": 1, "code": "linguistic", "text": "I enjoy reading books, essays, or articles and easily pick up new words." },
+    { "id": 2, "code": "linguistic", "text": "I express my thoughts clearly when speaking or writing stories and notes." },
+    { "id": 3, "code": "linguistic", "text": "Word games, debates, or explaining ideas to others come naturally to me." },
+    { "id": 4, "code": "linguistic", "text": "I remember things better when I write them down or summarize them in words." },
+    { "id": 5, "code": "linguistic", "text": "People often compliment how I articulate or present my ideas." },
+    { "id": 6, "code": "linguistic", "text": "I like editing, proofreading, or crafting persuasive messages." },
+    { "id": 7, "code": "logical", "text": "I enjoy solving math problems, logic puzzles, and brainteasers." },
+    { "id": 8, "code": "logical", "text": "I like finding patterns, rules, or cause-and-effect relationships." },
+    { "id": 9, "code": "logical", "text": "I prefer analyzing facts and data before making a decision." },
+    { "id": 10, "code": "logical", "text": "Estimating numbers, budgeting, or working with spreadsheets feels easy to me." },
+    { "id": 11, "code": "logical", "text": "I enjoy testing hypotheses step by step to see why something works." },
+    { "id": 12, "code": "logical", "text": "Structured systems and logical arguments appeal to me." },
+    { "id": 13, "code": "spatial", "text": "I can easily picture objects, layouts, or scenes in my mind." },
+    { "id": 14, "code": "spatial", "text": "I am good at reading maps, charts, blueprints, or visual diagrams." },
+    { "id": 15, "code": "spatial", "text": "I care about visual aesthetics, colors, symmetry, and layout design." },
+    { "id": 16, "code": "spatial", "text": "I can mentally rotate shapes or imagine how a space will look redesigned." },
+    { "id": 17, "code": "spatial", "text": "Doodling, sketching, photography, or visual presentation helps me think." },
+    { "id": 18, "code": "spatial", "text": "I rarely get lost and have a strong sense of direction." },
+    { "id": 19, "code": "kinesthetic", "text": "I learn best by doing hands-on activities rather than just reading." },
+    { "id": 20, "code": "kinesthetic", "text": "I enjoy sports, physical exercise, dance, or active movement." },
+    { "id": 21, "code": "kinesthetic", "text": "I am good at building, fixing, or crafting things with my hands." },
+    { "id": 22, "code": "kinesthetic", "text": "Sitting still for very long periods makes me restless." },
+    { "id": 23, "code": "kinesthetic", "text": "I have strong physical coordination, reflexes, or dexterity." },
+    { "id": 24, "code": "kinesthetic", "text": "Using gestures or acting out scenarios helps me communicate." },
+    { "id": 25, "code": "musical", "text": "I easily notice rhythms, beats, melodies, or background music." },
+    { "id": 26, "code": "musical", "text": "I can tell when a musical note or pitch sounds slightly off." },
+    { "id": 27, "code": "musical", "text": "Listening to music helps me focus, relax, or get into a mood." },
+    { "id": 28, "code": "musical", "text": "I enjoy singing, playing an instrument, or creating beats/tunes." },
+    { "id": 29, "code": "musical", "text": "I remember songs, jingles, or rhythmic patterns effortlessly." },
+    { "id": 30, "code": "musical", "text": "Tone of voice and vocal rhythm strongly affect how I listen to people." },
+    { "id": 31, "code": "interpersonal", "text": "I easily sense how other people are feeling or what they need." },
+    { "id": 32, "code": "interpersonal", "text": "I enjoy working in teams, collaborating, and helping group members." },
+    { "id": 33, "code": "interpersonal", "text": "Friends often come to me for advice, support, or a listening ear." },
+    { "id": 34, "code": "interpersonal", "text": "I find it natural to strike up conversations and build rapport." },
+    { "id": 35, "code": "interpersonal", "text": "I can help resolve disagreements or bring people together." },
+    { "id": 36, "code": "interpersonal", "text": "Leading or motivating a group feels energizing to me." },
+    { "id": 37, "code": "intrapersonal", "text": "I spend time reflecting on my own feelings, values, and goals." },
+    { "id": 38, "code": "intrapersonal", "text": "I understand my own strengths and limitations fairly well." },
+    { "id": 39, "code": "intrapersonal", "text": "I enjoy having quiet time alone to think and recharge." },
+    { "id": 40, "code": "intrapersonal", "text": "I am self-driven and don't always need outside approval to work hard." },
+    { "id": 41, "code": "intrapersonal", "text": "I think carefully about why I react the way I do in situations." },
+    { "id": 42, "code": "intrapersonal", "text": "Journaling or setting personal milestones appeals to me." },
+    { "id": 43, "code": "naturalistic", "text": "I feel refreshed spending time outdoors in nature, parks, or hills." },
+    { "id": 44, "code": "naturalistic", "text": "I enjoy observing plants, animals, weather, or natural surroundings." },
+    { "id": 45, "code": "naturalistic", "text": "I care deeply about environmental protection and wildlife." },
+    { "id": 46, "code": "naturalistic", "text": "I like categorizing or noticing subtle differences in natural things." },
+    { "id": 47, "code": "naturalistic", "text": "Gardening, caring for pets, or nature trips interest me." },
+    { "id": 48, "code": "naturalistic", "text": "I notice changes in the environment or seasons around me." },
+    { "id": 49, "code": "existential", "text": "I often think about big questions like purpose, life, and human nature." },
+    { "id": 50, "code": "existential", "text": "I like connecting ideas to broader ethical or philosophical themes." },
+    { "id": 51, "code": "existential", "text": "I wonder how society, history, or human choices shape the bigger picture." },
+    { "id": 52, "code": "existential", "text": "Deep, meaningful conversations about values appeal to me." },
+    { "id": 53, "code": "existential", "text": "I like stepping back to see how smaller details fit into a whole." },
+    { "id": 54, "code": "existential", "text": "Questions about fairness, truth, or meaning stay on my mind." }
+  ]
+}
+
+07_multiple_intelligence_test.scorer.ts
+TypeScript
+
+import data from "./07_multiple_intelligence_test.json";
+
+export function scoreMultipleIntelligenceTest(answers: Array<number | null>) {
+  const totals: Record<string, number> = {};
+  Object.keys(data.intelligences).forEach((k) => {
+    totals[k] = 0;
+  });
+
+  data.questions.forEach((q, idx) => {
+    const val = answers[idx];
+    if (typeof val === "number" && val >= 1 && val <= 7) {
+      totals[q.code] += val;
+    }
+  });
+
+  // 6 questions per intelligence, max score = 42
+  return Object.entries(totals)
+    .sort((a, b) => b[1] - a[1])
+    .map(([code, score]) => ({
+      code,
+      score,
+      maxScore: 42,
+      percentage: Math.round((score / 42) * 100),
+      ...(data.intelligences[code as keyof typeof data.intelligences] ?? { name: code, strength: "" }),
+      careers: data.clusterMap[code as keyof typeof data.clusterMap] ?? [],
+      indicativeRange: data.salaryMap[code as keyof typeof data.salaryMap] ?? "",
+    }));
+}
+
+8. Personality Test (16 Personality Types · E/I, S/N, T/F, J/P)
+08_personality_test.json
+JSON
+
+{
+  "testId": "personality-test",
+  "title": "Personality Type Assessment (16 Types)",
+  "scale": [
+    "Strongly Disagree",
+    "Disagree",
+    "Neutral",
+    "Agree",
+    "Strongly Agree"
+  ],
+  "dichotomies": ["EI", "SN", "TF", "JP"],
+  "questions": [
+    { "id": 1, "text": "I feel energized after spending time with a group of people.", "dichotomy": "EI", "poleForHigh": "E", "reverse": false },
+    { "id": 2, "text": "I prefer quiet solo time to recharge my mental energy.", "dichotomy": "EI", "poleForHigh": "I", "reverse": false },
+    { "id": 3, "text": "I easily strike up conversations with unfamiliar people.", "dichotomy": "EI", "poleForHigh": "E", "reverse": false },
+    { "id": 4, "text": "I tend to think things through internally before speaking.", "dichotomy": "EI", "poleForHigh": "I", "reverse": false },
+    { "id": 5, "text": "I pay close attention to concrete facts and practical details.", "dichotomy": "SN", "poleForHigh": "S", "reverse": false },
+    { "id": 6, "text": "I enjoy imagining future possibilities and abstract concepts.", "dichotomy": "SN", "poleForHigh": "N", "reverse": false },
+    { "id": 7, "text": "I trust proven experience more than theoretical speculation.", "dichotomy": "SN", "poleForHigh": "S", "reverse": false },
+    { "id": 8, "text": "I often look for hidden meanings, patterns, and big-picture connections.", "dichotomy": "SN", "poleForHigh": "N", "reverse": false },
+    { "id": 9, "text": "I make decisions primarily using objective logic and fairness.", "dichotomy": "TF", "poleForHigh": "T", "reverse": false },
+    { "id": 10, "text": "I weigh how a decision will affect people's feelings and harmony.", "dichotomy": "TF", "poleForHigh": "F", "reverse": false },
+    { "id": 11, "text": "In debates, consistency and truth matter more to me than tact.", "dichotomy": "TF", "poleForHigh": "T", "reverse": false },
+    { "id": 12, "text": "I naturally empathize with others' emotions and viewpoints.", "dichotomy": "TF", "poleForHigh": "F", "reverse": false },
+    { "id": 13, "text": "I like having clear plans, checklists, and settled decisions.", "dichotomy": "JP", "poleForHigh": "J", "reverse": false },
+    { "id": 14, "text": "I prefer keeping my options open and adapting as situations unfold.", "dichotomy": "JP", "poleForHigh": "P", "reverse": false },
+    { "id": 15, "text": "Finishing tasks well before a deadline gives me peace of mind.", "dichotomy": "JP", "poleForHigh": "J", "reverse": false },
+    { "id": 16, "text": "Spontaneous exploration feels more natural to me than rigid schedules.", "dichotomy": "JP", "poleForHigh": "P", "reverse": false }
+  ],
+  "typeData": {
+    "INTJ": { "name": "The Architect", "tagline": "Strategic, analytical, and independent systems thinker." },
+    "INTP": { "name": "The Logician", "tagline": "Curious, conceptual problem-solver driven by understanding." },
+    "ENTJ": { "name": "The Commander", "tagline": "Decisive, visionary organizer who rallies people toward goals." },
+    "ENTP": { "name": "The Debater", "tagline": "Inventive, quick-witted challenger of ideas and conventions." },
+    "INFJ": { "name": "The Advocate", "tagline": "Insightful, principled guide motivated by deep meaning." },
+    "INFP": { "name": "The Mediator", "tagline": "Empathetic, idealistic creator guided by core values." },
+    "ENFJ": { "name": "The Protagonist", "tagline": "Charismatic, supportive mentor who inspires growth in others." },
+    "ENFP": { "name": "The Campaigner", "tagline": "Enthusiastic, imaginative connector who spots new opportunities." },
+    "ISTJ": { "name": "The Logistician", "tagline": "Dependable, thorough planner who values order and accuracy." },
+    "ISFJ": { "name": "The Defender", "tagline": "Warm, conscientious protector who cares deeply for practical needs." },
+    "ESTJ": { "name": "The Executive", "tagline": "Structured, results-oriented leader who brings order to teams." },
+    "ESFJ": { "name": "The Consul", "tagline": "Sociable, caring organizer focused on community and cooperation." },
+    "ISTP": { "name": "The Virtuoso", "tagline": "Hands-on, observant troubleshooter skilled with tools and systems." },
+    "ISFP": { "name": "The Adventurer", "tagline": "Flexible, aesthetic-minded creator who lives in the present moment." },
+    "ESTP": { "name": "The Entrepreneur", "tagline": "Energetic, pragmatic doer who thrives in live action." },
+    "ESFP": { "name": "The Entertainer", "tagline": "Lively, people-focused collaborator who brings energy to any room." }
+  }
+}
+
+08_personality_test.scorer.ts
+TypeScript
+
+import data from "./08_personality_test.json";
+
+export function scorePersonalityTest(answers: Array<number | null>) {
+  const poleScores: Record<string, number> = { E: 0, I: 0, S: 0, N: 0, T: 0, F: 0, J: 0, P: 0 };
+
+  data.questions.forEach((q, idx) => {
+    const raw = answers[idx];
+    if (typeof raw === "number" && raw >= 1 && raw <= 5) {
+      const val = q.reverse ? 6 - raw : raw;
+      poleScores[q.poleForHigh] += val;
+    }
+  });
+
+  const typeCode = [
+    poleScores.E >= poleScores.I ? "E" : "I",
+    poleScores.S >= poleScores.N ? "S" : "N",
+    poleScores.T >= poleScores.F ? "T" : "F",
+    poleScores.J >= poleScores.P ? "J" : "P",
+  ].join("");
+
+  const profile = data.typeData[typeCode as keyof typeof data.typeData];
+
+  return {
+    typeCode,
+    poleScores,
+    profile,
+  };
+}
+
+9. Stream Selector Test (6 Sections · 4 Streams: Science-Math, Commerce, Science-Bio, Humanities)
+09_stream_selector_test.json
+JSON
+
+{
+  "testId": "stream-selector-test",
+  "title": "Post-10th Stream Selector Assessment",
+  "scale": [
+    "Strongly Disagree",
+    "Disagree",
+    "Neutral",
+    "Agree",
+    "Strongly Agree"
+  ],
+  "streamDatabase": {
+    "sci_math": {
+      "code": "sci_math",
+      "name": "Science (PCM / Mathematics)",
+      "description": "Ideal for engineering, computer science, architecture, data analytics, defense technical entries, and quantitative sciences.",
+      "keySubjects": ["Physics", "Chemistry", "Mathematics", "Computer Science / Informatics Practices"]
+    },
+    "commerce": {
+      "code": "commerce",
+      "name": "Commerce",
+      "description": "Ideal for finance, accounting (CA/CS/CMA), management (BBA/IPM), economics, banking, business analytics, and corporate law.",
+      "keySubjects": ["Accountancy", "Business Studies", "Economics", "Mathematics / Applied Mathematics"]
+    },
+    "sci_bio": {
+      "code": "sci_bio",
+      "name": "Science (PCB / Biology)",
+      "description": "Ideal for medicine (MBBS/BDS/BAMS), biotechnology, pharmacy, genetics, nutrition, allied health, and life sciences.",
+      "keySubjects": ["Physics", "Chemistry", "Biology", "Biotechnology / Psychology"]
+    },
+    "humanities": {
+      "code": "humanities",
+      "name": "Humanities / Arts",
+      "description": "Ideal for law (BA LLB), psychology, mass media, journalism, public policy/civil services, design, literature, and social sciences.",
+      "keySubjects": ["History", "Political Science", "Economics", "Psychology / Sociology / Fine Arts"]
+    }
+  },
+  "sections": [
+    {
+      "name": "Analytical & Quantitative Aptitude",
+      "questions": [
+        { "id": "ss_1", "text": "I enjoy solving algebraic equations, geometry proofs, and numerical word problems.", "weights": { "sci_math": 5, "commerce": 3, "sci_bio": 2, "humanities": 1 } },
+        { "id": "ss_2", "text": "I like analyzing charts, budgets, financial figures, or statistical trends.", "weights": { "commerce": 5, "sci_math": 4, "sci_bio": 2, "humanities": 2 } },
+        { "id": "ss_3", "text": "I enjoy figuring out how mechanical devices, circuits, or software systems work.", "weights": { "sci_math": 5, "sci_bio": 2, "commerce": 1, "humanities": 1 } }
+      ]
+    },
+    {
+      "name": "Life Sciences & Natural Systems",
+      "questions": [
+        { "id": "ss_4", "text": "I am fascinated by the human body, health, diseases, and medical treatments.", "weights": { "sci_bio": 5, "humanities": 2, "sci_math": 1, "commerce": 1 } },
+        { "id": "ss_5", "text": "I enjoy observing plants, animals, ecosystems, and biological lab experiments.", "weights": { "sci_bio": 5, "humanities": 2, "sci_math": 2, "commerce": 1 } }
+      ]
+    },
+    {
+      "name": "Business, Markets & Organization",
+      "questions": [
+        { "id": "ss_6", "text": "I am interested in how businesses earn profit, market products, and manage money.", "weights": { "commerce": 5, "humanities": 2, "sci_math": 2, "sci_bio": 1 } },
+        { "id": "ss_7", "text": "I like organizing events, leading teams, or planning projects efficiently.", "weights": { "commerce": 4, "humanities": 4, "sci_math": 2, "sci_bio": 2 } }
+      ]
+    },
+    {
+      "name": "Society, Law, Culture & Expression",
+      "questions": [
+        { "id": "ss_8", "text": "I enjoy reading about history, society, governance, politics, or human behavior.", "weights": { "humanities": 5, "commerce": 2, "sci_bio": 2, "sci_math": 1 } },
+        { "id": "ss_9", "text": "I like writing, debating, speaking publicly, or creating visual/media work.", "weights": { "humanities": 5, "commerce": 3, "sci_bio": 1, "sci_math": 1 } }
+      ]
+    },
+    {
+      "name": "Study & Problem-Solving Style",
+      "questions": [
+        { "id": "ss_10", "text": "I prefer working through structured formulas and step-by-step technical rules.", "weights": { "sci_math": 4, "commerce": 4, "sci_bio": 2, "humanities": 1 } },
+        { "id": "ss_11", "text": "I enjoy open-ended discussions, case studies, and multiple perspectives.", "weights": { "humanities": 5, "commerce": 3, "sci_bio": 2, "sci_math": 2 } }
+      ]
+    },
+    {
+      "name": "Long-Term Career Vision",
+      "questions": [
+        { "id": "ss_12", "text": "I see myself in engineering, tech, finance, healthcare, law, media, or civil services.", "weights": { "sci_math": 3, "commerce": 3, "sci_bio": 3, "humanities": 3 } }
+      ]
+    }
+  ]
+}
+
+09_stream_selector_test.scorer.ts
+TypeScript
+
+import data from "./09_stream_selector_test.json";
+
+export type StreamCode = keyof typeof data.streamDatabase;
+
+export function scoreStreamSelectorTest(answers: Array<number | null>) {
+  const rawTotals: Record<StreamCode, number> = {
+    sci_math: 0,
+    commerce: 0,
+    sci_bio: 0,
+    humanities: 0,
+  };
+  const maxTotals: Record<StreamCode, number> = {
+    sci_math: 0,
+    commerce: 0,
+    sci_bio: 0,
+    humanities: 0,
+  };
+
+  const flatQuestions = data.sections.flatMap((s) => s.questions);
+
+  flatQuestions.forEach((q, idx) => {
+    const weights = q.weights as Record<StreamCode, number>;
+    (Object.keys(rawTotals) as StreamCode[]).forEach((stream) => {
+      const w = weights[stream] ?? 0;
+      maxTotals[stream] += w * 5;
+      const ans = answers[idx];
+      if (typeof ans === "number" && ans >= 1 && ans <= 5) {
+        rawTotals[stream] += w * ans;
+      }
+    });
+  });
+
+  const rankedStreams = (Object.keys(rawTotals) as StreamCode[])
+    .map((code) => ({
+      code,
+      rawScore: rawTotals[code],
+      maxScore: maxTotals[code],
+      matchPercentage: maxTotals[code] > 0 ? Math.round((rawTotals[code] / maxTotals[code]) * 100) : 0,
+      ...data.streamDatabase[code],
+    }))
+    .sort((a, b) => b.matchPercentage - a.matchPercentage || b.rawScore - a.rawScore);
+
+  return {
+    recommendedStream: rankedStreams[0],
+    rankedStreams,
+    rawTotals,
+  };
+}
