@@ -8,6 +8,13 @@ import fs from 'fs'
 import path from 'path'
 import { NormAssessment, NormQuestion, DimensionDef, QuestionType } from './types'
 
+// Per-question pacing: 20-30 seconds (25s midpoint). Total assessment
+// duration is derived from the question count so every test reflects this.
+const SECONDS_PER_QUESTION = 25
+function estMinutes(questionCount: number): number {
+  return Math.max(1, Math.round((questionCount * SECONDS_PER_QUESTION) / 60))
+}
+
 const OUT = path.join(process.cwd(), 'scripts', 'out')
 const cache: Record<string, any> = {}
 const load = (slug: string): any => {
@@ -67,7 +74,7 @@ function learningStyle(): NormAssessment {
     purpose: 'To help students understand how they learn best so they can study more effectively and choose complementary learning strategies.',
     targetPopulation: 'Students of all ages; particularly useful for secondary and senior secondary students.',
     instructions: 'Read each statement and honestly rate how much it describes you. There are no right or wrong answers — choose the response that feels most true for you.',
-    estimatedMinutes: 10, category: 'LEARNING', scoringMethod: 'SCORING_MAP', questions, dimensions: dims,
+    estimatedMinutes: estMinutes(questions.length), category: 'LEARNING', scoringMethod: 'SCORING_MAP', questions, dimensions: dims,
   }
 }
 
@@ -107,7 +114,7 @@ function personality(): NormAssessment {
     purpose: 'To reveal natural personality preferences that inform communication style, work approach and compatible career environments.',
     targetPopulation: 'Students aged 14+ and adults.',
     instructions: 'For each question you will see two statements. Choose the one that describes you MORE naturally — even if both sometimes apply. Go with your first instinct.',
-    estimatedMinutes: 12, category: 'PERSONALITY', scoringMethod: 'FORCED_CHOICE_PAIR', questions, dimensions: dims,
+    estimatedMinutes: estMinutes(questions.length), category: 'PERSONALITY', scoringMethod: 'FORCED_CHOICE_PAIR', questions, dimensions: dims,
   }
 }
 
@@ -139,7 +146,7 @@ function multipleIntelligence(): NormAssessment {
     purpose: 'To help students discover their unique intellectual strengths beyond traditional academic ability and align learning/careers accordingly.',
     targetPopulation: 'Students aged 12+ and adults.',
     instructions: 'Rate how much each statement describes you on the 7-point scale. Be honest — every intelligence is valuable, so there are no better or worse results.',
-    estimatedMinutes: 12, category: 'INTELLIGENCE', scoringMethod: 'SCORING_MAP', questions, dimensions: dims,
+    estimatedMinutes: estMinutes(questions.length), category: 'INTELLIGENCE', scoringMethod: 'SCORING_MAP', questions, dimensions: dims,
   }
 }
 
@@ -170,7 +177,7 @@ function branchSelector(slug: string, title: string, shortTitle: string, field: 
     purpose: `To identify the ${field} specialisation areas that best match the student\u2019s interests and aptitudes, supporting an informed branch choice.`,
     targetPopulation: pop,
     instructions: 'Rate how strongly each statement reflects your feelings. Answer honestly — your genuine interests will point to your best-fit specialisation.',
-    estimatedMinutes: Math.max(8, Math.round(d.QUESTIONS.length / 8)),
+    estimatedMinutes: estMinutes(d.QUESTIONS.length),
     category: 'BRANCH', scoringMethod: 'SCORING_MAP', questions, dimensions: dims,
   }
 }
@@ -219,7 +226,7 @@ function streamSelector(): NormAssessment {
     purpose: 'To help Class 10 students make an informed stream choice by balancing what they enjoy with what they are naturally suited to.',
     targetPopulation: 'Class 10 students choosing their academic stream.',
     instructions: 'Answer every question honestly. Some ask what you enjoy; others test logic, data or verbal skills. There are no right or wrong answers for interest questions — choose what feels truest to you.',
-    estimatedMinutes: 25, category: 'STREAM', scoringMethod: 'DOMAIN_STREAM', questions, dimensions: streamMeta, recommendations: recs,
+    estimatedMinutes: estMinutes(questions.length), category: 'STREAM', scoringMethod: 'DOMAIN_STREAM', questions, dimensions: streamMeta, recommendations: recs,
   }
 }
 
@@ -322,7 +329,7 @@ function idealCareer(): NormAssessment {
     purpose: 'To integrate personality, interest and values data into holistic career guidance aligned with the student\u2019s natural profile.',
     targetPopulation: 'Students aged 15+ and adults exploring career direction.',
     instructions: 'Answer each question spontaneously. The first part uses Yes/No; later parts ask how much you would enjoy specific careers or how important each motivator is to you.',
-    estimatedMinutes: 25, category: 'CAREER', scoringMethod: 'SCORING_MAP', questions, dimensions: dims,
+    estimatedMinutes: estMinutes(questions.length), category: 'CAREER', scoringMethod: 'SCORING_MAP', questions, dimensions: dims,
   }
 }
 
@@ -363,7 +370,7 @@ function multiDimensional(): NormAssessment {
     purpose: 'To provide a 360\u00b0 psychometric snapshot in one sitting, combining the key dimensions that inform academic and career guidance.',
     targetPopulation: 'Students from Class 8 through postgraduation; question banks adapt by grade.',
     instructions: 'Each section uses a tailored 5-point response scale. Pick the option that best reflects you. The assessment flows through five short sections of 12 questions each.',
-    estimatedMinutes: 15, category: 'MULTI', scoringMethod: 'SCORING_MAP', questions, dimensions: dims, multiClass: true,
+    estimatedMinutes: estMinutes(questions.length), category: 'MULTI', scoringMethod: 'SCORING_MAP', questions, dimensions: dims, multiClass: true,
   }
 }
 
